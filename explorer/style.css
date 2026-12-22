@@ -1,0 +1,246 @@
+/* MEDii Product Index — explorer.html (demo).
+   Loaded after style.css: reuses its tokens (--ink, --blue, --line, --muted), [hidden] rule,
+   focus ring, language select and dark mode (the whole page is inverted, pictures inverted back).
+
+   Base rules = a plain product grid. That is the page without JavaScript and the "Grid" view.
+   explorer.js sets .ix[data-view="stage"] for the one-product-at-a-time view:
+     >=1360px  rail fixed on the left · name wheel · card in the page centre · compare slot
+     901-1359  same, the rail becomes a top row
+     <=900px   swipe cards with a bottom sheet; compare opens full screen */
+
+.ix-body{background:#fff;overflow-x:hidden}
+.ix{--c:#f4f5f7;--c2:#fafafb;--soft:#667085;--r:28px;--h:clamp(300px,calc(100vh - 284px),620px);--w:calc(var(--h)*.8);
+  position:relative;display:flex;flex-direction:column;min-height:100vh;color:var(--ink);font-size:14px;line-height:1.45}
+@supports (height:100svh){.ix{--h:clamp(300px,calc(100svh - 284px),620px);min-height:100svh}}
+html[data-font] .ix :is(h1,h2,h3,h4){font-family:inherit;font-weight:600;letter-spacing:0}
+.ix svg{width:20px;height:20px}
+.ix-vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.ix-skip{position:absolute;left:16px;top:-64px;z-index:30;padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px}
+.ix-skip:focus{top:12px}
+
+/* ---- rail: logo, grid switch, site tools ---- */
+.ix-rail{display:flex;align-items:center;gap:10px 16px;padding:12px 20px 0;font-size:13px;color:var(--soft)}
+.ix-logo{flex:none;margin-right:auto;border-radius:8px}
+.ix-logo img{width:38px;height:38px;object-fit:contain}
+.ix-switch{display:inline-flex;align-items:center;gap:9px;color:var(--ink);cursor:pointer;white-space:nowrap}
+.ix-switch input{-webkit-appearance:none;appearance:none;flex:none;position:relative;width:32px;height:18px;margin:0;border:1px solid #cfd6e0;border-radius:999px;background:#fff;cursor:pointer;transition:background .25s,border-color .25s}
+.ix-switch input::before{content:"";position:absolute;top:3px;left:3px;width:10px;height:10px;border-radius:50%;background:var(--soft);transition:transform .25s,background .25s}
+.ix-switch input:checked{background:var(--ink);border-color:var(--ink)}
+.ix-switch input:checked::before{transform:translateX(14px);background:#fff}
+.ix-tools{display:flex;align-items:center;gap:4px}
+.ix-tools>a,.ix-tools>button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:36px;height:36px;padding:0 8px;border-radius:999px;color:var(--ink);font-size:12px;font-variant-numeric:tabular-nums;transition:background .25s}
+.ix-tools>a:hover,.ix-tools>button:hover{background:var(--c)}
+.ix-tools svg{width:18px;height:18px}
+.ix-tools select[data-language]{height:34px;padding:0 8px;font-size:12px}
+.ix-credit{display:none;margin:0;line-height:1.7}
+.ix-credit a{display:block;width:fit-content;transition:color .25s}
+.ix-credit a:hover{color:var(--ink)}
+
+/* ---- category tabs ---- */
+.ix-top{display:flex;justify-content:center;padding:14px 16px 0}
+.ix-tabs{display:flex;gap:2px;max-width:100%;padding:4px;border:1px solid var(--line);border-radius:999px;background:#fff;box-shadow:0 1px 2px rgba(10,27,53,.05);overflow-x:auto;scrollbar-width:none}
+.ix-tabs::-webkit-scrollbar{display:none}
+.ix-tabs button{flex:none;display:inline-flex;align-items:baseline;gap:7px;padding:7px 14px;border-radius:999px;color:var(--soft);font-size:14px;white-space:nowrap;transition:background .25s,color .25s}
+.ix-tabs button span{font-size:13px;font-variant-numeric:tabular-nums}
+.ix-tabs button:hover{color:var(--ink)}
+.ix-tabs button[aria-pressed="true"]{background:var(--c);color:var(--ink)}
+.ix-tabs button:focus-visible{outline-offset:-2px;border-radius:999px}
+
+/* ---- products: grid by default ---- */
+.ix-main{flex:1 1 auto;min-width:0;padding:28px 20px 72px}
+.ix-title{margin:0 0 20px;font-size:14px;color:var(--soft)}
+.ix-track{position:relative;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:32px 14px}
+.ix-item{position:relative;display:flex;flex-direction:column;min-width:0}
+.ix-card{position:relative;display:flex;flex-direction:column;min-height:0;border-radius:var(--r);background:var(--c);overflow:hidden}
+.ix-photo{position:relative;flex:1 1 auto;min-height:0;display:block;aspect-ratio:4/5}
+.ix-photo img{position:absolute;inset:9%;width:82%;height:82%;object-fit:contain;border-radius:14px;mix-blend-mode:multiply;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ix-photo:focus-visible{outline-offset:-6px;border-radius:var(--r)}
+.ix-item:hover .ix-photo img{transform:scale(1.03)}
+/* dark mode inverts pictures back, so blending with the card would hide them */
+html[data-theme="dark"] .ix-photo img{mix-blend-mode:normal}
+.ix-save{position:absolute;top:12px;right:12px;z-index:2;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--ink);transition:background .25s,color .25s,transform .25s}
+.ix-save:hover{color:var(--blue);transform:scale(1.06)}
+.ix-save.is-saved,.ix-save.is-saved:hover{background:var(--blue);color:#fff}
+.ix .ix-save svg{width:17px;height:17px}
+.ix-meta{order:1;display:flex;align-items:center;gap:10px;min-width:0;margin:12px 4px 0}
+.ix-no{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c);color:var(--soft);font-size:11px;font-weight:600;font-variant-numeric:tabular-nums}
+.ix-head{min-width:0}
+.ix-line{display:flex;align-items:baseline;gap:7px;min-width:0}
+.ix-name{min-width:0;font-size:14px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ix-cat{flex:none;font-size:13px;color:var(--soft);white-space:nowrap}
+.ix-sub{margin:0;font-size:13px;line-height:1.35;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ix-info{display:none}
+.ix-info-in{font-size:13px;line-height:1.55}
+.ix-info-pad{padding:4px 22px 20px}
+.ix-desc{margin:0 0 10px}
+.ix-specs{list-style:none;margin:0 0 12px;padding:0;border-top:1px solid var(--line)}
+.ix-specs li{padding:6px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.ix-more{display:inline-flex;align-items:center;gap:6px;font-weight:600;border-bottom:1px solid currentColor;transition:color .25s,gap .25s}
+.ix-more:hover{color:var(--blue);gap:10px}
+
+/* ---- toolbar (heart · compare · share · specs) ---- */
+.ix-bar{display:inline-flex;gap:2px;padding:4px;border:1px solid var(--line);border-radius:999px;background:#fff;box-shadow:0 1px 2px rgba(10,27,53,.05)}
+.ix-bar button{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;color:var(--ink);transition:background .2s,color .2s}
+.ix-bar button:hover,.ix-bar button[aria-expanded="true"]{background:var(--c)}
+.ix-bar button.is-saved,.ix-bar button.is-saved:hover{background:var(--blue);color:#fff}
+.ix-bar button:focus-visible{outline-offset:1px;border-radius:50%}
+.ix-count{font-size:12px;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ix-toast{position:fixed;left:50%;bottom:24px;z-index:40;max-width:calc(100vw - 32px);padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;transform:translateX(-50%)}
+.ix-toast:empty{display:none}
+
+/* The stage-only parts stay out of the grid view (and out of the page without JavaScript). */
+.ix:not([data-view="stage"]) :is(.ix-wheel,.ix-sheet,.ix-compare){display:none}
+
+/* ================= stage view ================= */
+.ix[data-view="stage"] .ix-title{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ix[data-view="stage"] .ix-info{display:grid;flex:none;grid-template-rows:0fr;max-height:64%;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.ix[data-view="stage"] .ix-info-in{min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .45s}
+.ix[data-view="stage"][data-info="1"] .ix-info,.ix[data-view="stage"] .ix-versus .ix-info{grid-template-rows:1fr}
+.ix[data-view="stage"][data-info="1"] .ix-info-in,.ix[data-view="stage"] .ix-versus .ix-info-in{overflow-y:auto;visibility:visible;transition-delay:0s}
+.ix[data-view="stage"] .ix-item:hover .ix-photo img{transform:none}
+
+/* compare slot: empty (+), picking (list), filled (second card) */
+.ix-add,.ix-picker{border-radius:var(--r);background:var(--c2)}
+.ix-add{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;color:var(--soft);font-size:13px;transition:background .25s,color .25s}
+.ix-add:hover{color:var(--ink)}
+.ix-plus{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#eceef2;color:var(--ink);transition:transform .3s,background .3s}
+.ix-add:hover .ix-plus{background:#e2e5ea;transform:scale(1.06)}
+.ix-picker{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.ix-picker-h{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 12px 8px 20px;font-size:13px;font-weight:600}
+.ix-x{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;transition:background .2s}
+.ix-x:hover{background:#eceef2}
+.ix-options{flex:1 1 auto;min-height:0;list-style:none;margin:0;padding:0 8px 12px;overflow-y:auto}
+.ix-options button{display:flex;align-items:center;gap:12px;width:100%;padding:7px 10px;border-radius:14px;text-align:left;transition:background .2s}
+.ix-options button:hover{background:#eceef2}
+.ix-options button:focus-visible{outline-offset:-2px;border-radius:14px}
+.ix-options img{flex:none;width:40px;height:40px;object-fit:contain;border-radius:8px;background:#fff}
+.ix-options span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ix-options strong{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis}
+.ix-options small{font-size:12px;color:var(--soft)}
+.ix-versus{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0}
+.ix-slots{width:100%;min-width:0}
+.ix-versus .ix-meta{order:0;margin:0 0 10px 4px;min-height:40px}
+
+@media (min-width:901px){
+  .ix[data-view="stage"]{--gap:40px}
+  .ix[data-view="stage"] .ix-main{display:grid;grid-template-columns:minmax(0,1fr) var(--w) minmax(0,1fr);column-gap:var(--gap);align-items:center;padding:8px 24px 24px}
+  /* name wheel: the selected name sits beside the card centre, the rest curve away */
+  .ix-wheel{position:relative;justify-self:end;width:min(280px,100%);height:var(--h)}
+  .ix-wheel ol{list-style:none;margin:0;padding:0}
+  .ix-wheel button{--o:0;--a:0;position:absolute;right:0;top:50%;max-width:100%;height:36px;margin-top:-18px;padding:0 2px;color:var(--soft);font-size:21px;line-height:36px;letter-spacing:-.01em;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transform-origin:100% 50%;
+    transform:translate3d(calc(var(--a)*var(--a)*-2.2px),calc(var(--o)*40px),0) rotate(calc(var(--o)*2.4deg)) scale(calc(1 - var(--a)*.07));
+    opacity:calc(1 - var(--a)*.2);transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .5s,color .3s}
+  .ix-wheel button:hover,.ix-wheel button:focus-visible{color:var(--ink);opacity:1}
+  .ix-wheel button[aria-selected="true"]{color:var(--ink)}
+  .ix-wheel button.is-far{visibility:hidden;pointer-events:none}
+  /* the cards share one cell; only the selected one shows */
+  .ix[data-view="stage"] .ix-stage{display:flex;flex-direction:column;align-items:center;min-width:0}
+  .ix[data-view="stage"] .ix-track{display:grid;grid-template-columns:minmax(0,1fr);gap:0;width:100%}
+  .ix[data-view="stage"] .ix-track .ix-item{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .35s,transform .5s cubic-bezier(.2,.7,.2,1),visibility 0s .35s}
+  .ix[data-view="stage"] .ix-track .ix-item.is-active{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+  .ix[data-view="stage"] .ix-track .ix-card{height:var(--h)}
+  .ix[data-view="stage"] .ix-track .ix-save{display:none}
+  .ix[data-view="stage"] .ix-meta{order:0;margin:0 0 10px 4px;min-height:40px}
+  .ix[data-view="stage"] .ix-photo{aspect-ratio:auto}
+  .ix-sheet{display:flex;justify-content:center;margin-top:12px}
+  .ix-now{display:none}
+  .ix-compare{justify-self:start;width:min(calc(var(--w)*.8),100%);min-width:0}
+  .ix-add,.ix-picker{height:calc(var(--h)*.9)}
+  .ix-versus [data-ix-slot="a"]{display:none}
+  .ix-versus .ix-card{height:calc(var(--h)*.9)}
+}
+@media (min-width:901px) and (max-width:1100px){.ix[data-view="stage"]{--gap:24px}.ix-wheel button{font-size:18px}}
+
+/* wide screens: the rail floats at the left edge, vertically centred */
+@media (min-width:1360px){
+  .ix{--h:clamp(320px,calc(100vh - 230px),640px)}
+  @supports (height:100svh){.ix{--h:clamp(320px,calc(100svh - 230px),640px)}}
+  .ix-rail{position:fixed;left:32px;top:50%;z-index:5;flex-direction:column;align-items:flex-start;gap:18px;width:150px;padding:0;transform:translateY(-50%)}
+  .ix-logo{margin:0 0 6px}
+  .ix-tools{flex-wrap:wrap;margin-left:-8px}
+  .ix-credit{display:block}
+  .ix-top{padding-top:26px}
+  .ix-wheel{width:min(280px,calc(100% - 170px))}
+  .ix:not([data-view="stage"]) .ix-main{padding:36px 48px 80px 230px}
+  .ix:not([data-view="stage"]) .ix-track{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:40px 20px}
+}
+@media (min-width:721px) and (max-width:1359px){
+  .ix:not([data-view="stage"]) .ix-main{padding:32px 5% 80px}
+  .ix:not([data-view="stage"]) .ix-track{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:40px 20px}
+}
+
+/* ---- phones and small tablets: swipe cards + bottom sheet ---- */
+@media (max-width:900px){
+  .ix[data-view="stage"]{height:100vh;min-height:520px}
+  @supports (height:100svh){.ix[data-view="stage"]{height:100svh}}
+  .ix[data-view="stage"] .ix-main{display:flex;flex-direction:column;min-height:0;padding:0}
+  .ix-wheel{display:none}
+  .ix[data-view="stage"] .ix-stage{flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
+  .ix[data-view="stage"] .ix-track{flex:1 1 auto;display:flex;gap:10px;min-height:0;padding:12px 20px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+  .ix[data-view="stage"] .ix-track::-webkit-scrollbar{display:none}
+  .ix[data-view="stage"] .ix-track .ix-item{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always}
+  .ix[data-view="stage"] .ix-track .ix-card{flex:1 1 auto}
+  .ix[data-view="stage"] .ix-track .ix-photo{aspect-ratio:auto}
+  .ix[data-view="stage"] .ix-track .ix-save{display:none}
+  /* the sheet shows the selected product's name; each card keeps its heading for screen readers */
+  .ix[data-view="stage"] .ix-track .ix-meta{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%)}
+  .ix-sheet{flex:none;display:flex;flex-direction:column;align-items:center;gap:10px;padding:12px 20px 16px;padding-bottom:max(16px,env(safe-area-inset-bottom));border-radius:24px 24px 0 0;background:#fff;box-shadow:0 -10px 30px -18px rgba(10,27,53,.28)}
+  .ix-now{display:flex;align-items:center;gap:12px;width:100%;min-width:0}
+  .ix-now .ix-head{flex:1 1 auto}
+  .ix-now strong{display:block;font-size:17px;font-weight:600;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  /* compare takes the whole screen once it is in use */
+  .ix-compare{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;padding:14px 14px 20px;background:#fff;overflow-y:auto}
+  .ix-compare[data-state="empty"]{display:none}
+  .ix-add{display:none}
+  .ix-picker{flex:1 1 auto}
+  .ix-versus{flex-direction:column-reverse;justify-content:flex-end}
+  .ix-slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+  .ix-versus .ix-card{--r:20px}
+  .ix-versus .ix-photo{flex:none;aspect-ratio:1}
+  .ix[data-view="stage"] .ix-versus .ix-info{max-height:none}
+  .ix[data-view="stage"] .ix-versus .ix-info-in{overflow:visible}
+  .ix-versus .ix-info-pad{padding:2px 14px 16px}
+  .ix-versus .ix-no{display:none}
+  .ix-versus .ix-line{flex-direction:column;gap:0}
+}
+@media (max-width:420px){.ix-rail{gap:8px;padding-inline:14px}.ix-tools select[data-language]{padding:0 4px}}
+
+@media (prefers-reduced-motion:reduce){
+  .ix[data-view="stage"] .ix-track .ix-item{transform:none}
+  .ix-add:hover .ix-plus,.ix-save:hover,.ix-item:hover .ix-photo img{transform:none}
+}
+
+/* Keep off-stage names out of the document's scroll area and keep model names readable. */
+.ix-wheel{overflow:clip;container-type:inline-size}
+.ix-wheel button{line-height:1.08;white-space:normal;text-wrap:balance;font-size:clamp(14px,8cqw,20px);overflow-wrap:anywhere}
+.ix-wheel .is-far{transform:none}
+.ix:not([data-view="stage"]) .ix-line,.ix-versus .ix-line{flex-wrap:wrap;gap:2px 7px}
+.ix:not([data-view="stage"]) .ix-meta,.ix-versus .ix-meta{align-items:flex-start}
+.ix:not([data-view="stage"]) .ix-head,.ix-versus .ix-head{width:100%}
+.ix:not([data-view="stage"]) :is(.ix-name,.ix-sub),.ix-versus :is(.ix-name,.ix-sub),.ix-now :is(strong,.ix-sub){max-width:100%;white-space:normal;overflow-wrap:anywhere;text-wrap:pretty}
+.ix:not([data-view="stage"]) .ix-cat{display:none}
+.ix:not([data-view="stage"]) .ix-card{flex:none}
+.ix:not([data-view="stage"]) .ix-sub{margin-top:3px}
+.ix[data-view="stage"] .ix-track .ix-cat{flex-shrink:1;overflow:hidden;text-overflow:ellipsis}
+.ix:not([data-view="stage"]) .ix-photo img,.ix[data-view=stage] .ix-photo img{border-radius:2px}
+@media (max-width:900px){
+ .ix-slots{grid-template-rows:auto auto}
+ .ix-slots [data-ix-slot],.ix-slots [data-ix-copy]{display:grid;grid-template-rows:subgrid;grid-row:1/3;align-self:start;min-width:0}
+ .ix-slots [data-ix-slot="a"]{grid-column:1}
+ .ix-slots [data-ix-slot="b"]{grid-column:2}
+ .ix-versus .ix-meta{order:initial;grid-row:1;margin:0 3px}
+ .ix-versus .ix-card{grid-row:2}
+ .ix-versus .ix-name{line-height:1.24}
+ .ix-versus .ix-photo{width:100%}
+ .ix-versus .ix-head{min-width:0}
+ .ix-versus .ix-line{align-items:flex-start;flex-wrap:nowrap}
+ .ix-versus .ix-cat{white-space:normal}
+ .ix-compare[data-state="filled"] .ix-versus{flex-shrink:0}
+}
+@media (min-width:901px){
+ .ix[data-view=stage] .ix-track .ix-line{flex-wrap:wrap;gap:1px 7px}
+ .ix[data-view=stage] .ix-track .ix-name{white-space:normal}
+ .ix-versus .ix-line .ix-cat{white-space:normal}
+ .ix[data-view=stage] .ix-track .ix-sub{white-space:normal}
+}
+

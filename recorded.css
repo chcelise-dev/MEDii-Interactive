@@ -1,0 +1,18 @@
+.recorded{overflow-wrap:anywhere}
+.recorded .pd{margin:clamp(24px,4.8vw,64px) 0}
+.recorded .pd-grid{grid-template-columns:repeat(auto-fit,minmax(min(285px,100%),1fr));gap:clamp(24px,3.1vw,48px)}
+.recorded .pd-grid figure{margin:0}
+.recorded .pd-grid figcaption{font-size:.89rem;margin-top:10px;color:var(--muted)}
+.recorded img{display:block;background:white;object-fit:contain;width:100%;height:auto;aspect-ratio:1.4;border-radius:12px;margin-bottom:20px}
+.recorded .pd-block{padding-top:22px}
+.recorded :is(h3,h4){font-size:clamp(18px,1.6vw,23px);line-height:1.45;margin:14px 0}
+.recorded .series-heading{margin:42px 0 24px}
+.recorded .series-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:start;gap:clamp(24px,5vw,84px);padding-block:40px;border-bottom:1px solid var(--line)}
+.recorded .series-item img{aspect-ratio:1;max-height:540px}
+.recorded .series-item h3{margin-top:0;font-size:clamp(21px,2.3vw,32px)}
+.recorded .series-item h4{font-size:1.04rem}
+.recorded .series-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr));gap:18px}
+.recorded .series-shots img{max-height:350px}
+main>section.wrap .recorded p,.recorded :is(p,li){line-height:1.8;font-size:16px;max-width:73ch;color:var(--ink);margin:10px 0}
+.recorded .faq-list{margin-top:24px}
+@media(max-width:760px){.recorded .series-item{grid-template-columns:1fr;padding-block:24px}.recorded .series-item img{max-height:340px;margin:0}}

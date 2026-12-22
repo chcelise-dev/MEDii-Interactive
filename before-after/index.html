@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>關於我們 · 改版前後對照 | About page · Before and after</title>
+<style>
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;font:15px/1.5 system-ui,-apple-system,"PingFang HK","Microsoft JhengHei",sans-serif;color:#14213d;background:#eef1f6}
+header{padding:14px 20px 12px;background:#fff;border-bottom:1px solid #d7dce6}
+h1{margin:0 0 10px;font-size:18px}
+h1 small{margin-left:10px;font-size:13px;font-weight:400;color:#5b6577}
+.row{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+fieldset{min-width:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0;padding:0;border:0}
+legend{float:left;margin-right:8px;padding:0;font-size:13px;color:#5b6577}
+label{cursor:pointer}
+label input{position:absolute;opacity:0}
+label span{display:inline-block;padding:6px 12px;border:1px solid #c3cad8;border-radius:999px;background:#fff;font-size:13px;line-height:1.3}
+label input:checked+span{border-color:#14213d;background:#14213d;color:#fff}
+label input:focus-visible+span{outline:3px solid #7aa7ff;outline-offset:2px}
+#note{margin:10px 0 0;font-size:13.5px;color:#2c3650}
+#note b{color:#b3261e}
+main{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px 20px 18px}
+section{display:flex;flex-direction:column;min-width:0;min-height:0}
+h2{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin:0 0 8px;font-size:14px}
+h2 em{font-style:normal;font-weight:400;font-size:12.5px;color:#5b6577}
+h2 a{margin-left:auto;font-weight:400;font-size:12.5px;color:#1d4ed8}
+.frame{flex:1;min-height:0;position:relative;overflow:hidden;border:1px solid #c3cad8;border-radius:10px;background:#fff}
+.frame iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;background:#fff}
+main.phone .frame{background:#dfe4ec}
+@media(max-width:760px){body{height:auto}main{grid-template-columns:minmax(0,1fr)}.frame{flex:none;height:80vh}header,main{padding-inline:13px}h1 small{display:block;margin:0}legend{width:100%}label span{padding:6px 9px}.row{gap:8px}h2 em{order:3;width:100%}}
+</style>
+</head>
+<body>
+<header>
+<h1>關於我們 · 改版前後對照<small>About page · Before and after</small></h1>
+<div class="row">
+<fieldset><legend>訪客來源 Visitor came from</legend>
+<label><input type="radio" name="from" value="none" checked><span>直接／Google　Direct</span></label>
+<label><input type="radio" name="from" value="beauty"><span>美容與健康　Beauty</span></label>
+<label><input type="radio" name="from" value="testing"><span>材料測試　Testing</span></label>
+<label><input type="radio" name="from" value="education"><span>教育器材　Education</span></label>
+</fieldset>
+<fieldset><legend>語言 Language</legend>
+<label><input type="radio" name="lang" value="" checked><span>繁</span></label>
+<label><input type="radio" name="lang" value="en-"><span>EN</span></label>
+<label><input type="radio" name="lang" value="cn-"><span>简</span></label>
+</fieldset>
+<fieldset><legend>畫面 Screen</legend>
+<label><input type="radio" name="width" value="1280" checked><span>桌面 Desktop</span></label>
+<label><input type="radio" name="width" value="390"><span>手機 Phone</span></label>
+</fieldset>
+</div>
+<p id="note" aria-live="polite"></p>
+</header>
+<main>
+<section>
+<h2>改版前 Before <em>所有訪客看到的次序相同 · same order for every visitor</em><a id="open-before" target="_blank" rel="noopener">另開分頁 Open</a></h2>
+<div class="frame"><iframe id="before" title="改版前 Before"></iframe></div>
+</section>
+<section>
+<h2>改版後 After <em id="after-tag"></em><a id="open-after" target="_blank" rel="noopener">另開分頁 Open</a></h2>
+<div class="frame"><iframe id="after" title="改版後 After"></iframe></div>
+</section>
+</main>
+<script>
+(function () {
+  var NOTES = {
+    none: ['沿用預設次序。Cosmoprof 合照 → 三大業務範疇 → 基建項目 → 美容展。',
+      'The default order is unchanged. Cosmoprof photo → three divisions → infrastructure projects → beauty fair. '],
+    beauty: ['<b>首先展示</b> Cosmoprof 合照及姊妹專業美容展相片，<b>其次展示</b> 五項基建項目。',
+      '<b>First</b> · the Cosmoprof photo and the Sisters BeautyPro fair photos. <b>Second</b> · the five infrastructure projects.'],
+    testing: ['<b>首先展示</b> 五項基建項目相片，<b>其次展示</b> Cosmoprof 合照及姊妹專業美容展。',
+      '<b>First</b> · the five infrastructure project photos. <b>Second</b> · the Cosmoprof photo and the Sisters BeautyPro fair.'],
+    education: ['教育器材暫未有學校項目相片，沿用公司簡介的預設次序。', 'Education visitors see the default order pending school project photos.']
+  };
+  var HEAD = { '': '「深耕香港 22 年」→「紮根香港 22 年」，下加一行「美容儀器及材料測試儀器供應商」。', 'en-': '英文標題不變。English heading unchanged.', 'cn-': '簡體標題保留「深耕」。Simplified Chinese heading keeps 深耕.' };
+  var TAGS = { none: '預設次序 · default order', beauty: '美容相片優先 · beauty photos first', testing: '工程相片優先 · engineering photos first', education: '預設次序 · default order' };
+  var $ = function (id) { return document.getElementById(id); };
+  var val = function (n) { return document.querySelector('input[name="' + n + '"]:checked').value; };
+  function fit() {
+    var w = +val('width');
+    document.querySelector('main').className = w < 600 ? 'phone' : '';
+    [].forEach.call(document.querySelectorAll('.frame'), function (box) {
+      var f = box.firstElementChild, s = Math.min(1, box.clientWidth / w);
+      f.style.width = w + 'px';
+      f.style.height = Math.ceil(box.clientHeight / s) + 'px';
+      f.style.transform = 'scale(' + s + ')';
+      f.style.left = Math.max(0, (box.clientWidth - w * s) / 2) + 'px';
+    });
+  }
+  var q=new URLSearchParams(location.search);
+  document.querySelectorAll('input[type=radio]').forEach(function(r){
+    if(q.get(r.name)===r.value) r.checked=true;
+  });
+  if(innerWidth<761 && !q.has('width')) document.querySelector('input[value="390"]').checked=true;
+  function load() {
+    var from = val('from'), pre = val('lang');
+    var b = 'before/' + pre + 'about.html', a = '../' + pre + 'about.html?from=' + from;
+    var design = new URLSearchParams();
+    ['banner','font','doors'].forEach(function(k){var v=q.get(k); if(/^[123]$/.test(v)) design.set(k,v);});
+    if(design.toString()){ b+='?'+design; a+='&'+design; }
+    $('before').src = b; $('after').src = a;
+    $('open-before').href = b; $('open-after').href = a;
+    $('after-tag').textContent = TAGS[from];
+    $('note').innerHTML = '改版後 · ' + NOTES[from][0] + ' ' + HEAD[pre] + '<br>After · ' + NOTES[from][1];
+  }
+  document.addEventListener('change', function (e) { if (e.target.name === 'width') fit(); else { load(); fit(); } });
+  window.addEventListener('resize', fit);
+  load(); fit();
+  if(window.ResizeObserver) new ResizeObserver(fit).observe(document.querySelector('header'));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+{
+  "_note": "Staff-editable settings. After changing this file run: node build.cjs  (then: node tests/site.test.cjs). Text arrays are [Traditional Chinese, English, Simplified Chinese]. A FAQ entry may carry an optional \"link\": { \"url\": \"https://…\", \"text\": \"shown text\" }, displayed at the end of its answer. whatsapp.sales is the sales WhatsApp number with its country code (e.g. 852 followed by the 8-digit Hong Kong number); while it is empty, the Send by WhatsApp buttons are not shown.",
+  "mail": {
+    "to": "sales@medii.com.hk",
+    "cc": [
+      "elise.chan@medii.com.hk",
+      "terence.chan@medii.com.hk"
+    ]
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/mediitech/",
+    "facebook": "https://www.facebook.com/MEDiiTech/"
+  },
+  "faq": [
+    {
+      "q": [
+        "麥廸科技有限公司代理哪些產品？",
+        "What products does MEDii Technology Limited distribute?",
+        "麦廸科技有限公司代理哪些产品？"
+      ],
+      "a": [
+        "麥廸科技有限公司成立於 2004 年，至今超過二十年，代理各類醫學美容、保健、建築測量及教學設備，主要貨源為韓國及歐美。醫學美容儀器包括冷凍導入儀、ND YAG 激光儀、CO2 激光儀、HIFU 聚焦超聲波、多極射頻儀、等離子機、增肌減脂儀、Aqua Peel 水漾深層清潔儀、808 激光脫毛儀及無針導入儀等；保健及專業設備包括身體成份分析儀（脂肪磅）及內窺鏡清洗器等；建築測量部門則供應 ELE、UTEST 等土木工程及材料測試儀器。",
+        "Founded in 2004, MEDii Technology Limited has spent more than twenty years distributing medical aesthetic, health, construction testing and education equipment, sourced mainly from Korea, Europe and the USA. Our aesthetic devices include cryo-infusion systems, ND YAG and CO2 lasers, HIFU focused ultrasound, multipolar radiofrequency, plasma devices, muscle-building and fat-reduction systems, Aqua Peel deep cleansing, 808 nm laser hair removal and needle-free infusion. Health and professional equipment includes body composition analysers and endoscope washers, while our construction testing division supplies ELE and UTEST civil engineering and materials testing instruments.",
+        "麦廸科技有限公司成立于 2004 年，至今超过二十年，代理各类医学美容、保健、建筑测量及教学设备，主要货源为韩国及欧美。医学美容仪器包括冷冻导入仪、ND YAG 激光仪、CO2 激光仪、HIFU 聚焦超声波、多极射频仪、等离子仪、增肌减脂仪、Aqua Peel 水漾深层清洁仪、808 激光脱毛仪及无针导入仪等；保健及专业设备包括人体成分分析仪（脂肪秤）及内窥镜清洗器等；建筑测量部门则供应 ELE、UTEST 等土木工程及材料测试仪器。"
+      ]
+    },
+    {
+      "q": [
+        "為何選擇麥廸科技有限公司？",
+        "Why choose MEDii Technology Limited?",
+        "为何选择麦廸科技有限公司？"
+      ],
+      "a": [
+        "麥廸成立超過二十年，每年均參加美容展覽，客戶遍佈香港、澳門及大中華地區，包括大型美容機構、纖體中心、化妝護膚品連鎖店、醫療機構、醫院、診所、大型建築公司、公營部門及機構、學校等。我們對客戶負責，服務至上，並多次獲得最佳醫學美容儀器供應商等殊榮。",
+        "MEDii has been established for more than twenty years and exhibits at beauty trade shows every year. Our customers across Hong Kong, Macau and Greater China include large beauty groups, slimming centres, cosmetics and skincare chains, medical institutions, hospitals, clinics, major construction companies, public bodies and schools. We put service and accountability to our customers first, and have been named best medical aesthetic equipment supplier on several occasions.",
+        "麦廸成立超过二十年，每年均参加美容展览，客户遍布香港、澳门及大中华地区，包括大型美容机构、纤体中心、化妆护肤品连锁店、医疗机构、医院、诊所、大型建筑公司、公营部门及机构、学校等。我们对客户负责，服务至上，并多次获得最佳医学美容仪器供应商等殊荣。"
+      ]
+    },
+    {
+      "q": [
+        "麥廸科技有限公司是可靠的美容儀器公司嗎？",
+        "Is MEDii Technology Limited a reliable beauty equipment supplier?",
+        "麦廸科技有限公司是可靠的美容仪器公司吗？"
+      ],
+      "a": [
+        "麥廸進口的儀器，絕大部份均獲得 KFDA、CE 或 SGS 等國際安全認證。每次出貨前，我們會再仔細檢查及測試貨物，確保一切正常，客戶可以安心選購。",
+        "The great majority of the equipment we import carries international safety certification such as KFDA, CE or SGS. Before every delivery we inspect and test the goods again to make sure everything works properly, so you can buy with confidence.",
+        "麦廸进口的仪器，绝大部分均获得 KFDA、CE 或 SGS 等国际安全认证。每次出货前，我们会再仔细检查及测试货物，确保一切正常，客户可以安心选购。"
+      ]
+    },
+    {
+      "q": [
+        "客戶可以試試儀器的效果嗎？",
+        "Can customers try a device first?",
+        "客户可以试试仪器的效果吗？"
+      ],
+      "a": [
+        "可以。客戶只要提前與我們預約時間，便可蒞臨麥廸體驗美容儀器的效果。我們務求客戶清楚了解所選購儀器的特色、好處及效果。預約時請在查詢表格選擇「試用儀器／預約示範」。",
+        "Yes. Simply book a time with us in advance and visit MEDii to experience the device for yourself. We want every customer to understand clearly the features, benefits and results of the equipment they choose. To book, select “Try a device / book a demo” in the enquiry form.",
+        "可以。客户只要提前与我们预约时间，便可莅临麦廸体验美容仪器的效果。我们务求客户清楚了解所选购仪器的特色、好处及效果。预约时请在查询表格选择「试用仪器／预约示范」。"
+      ]
+    },
+    {
+      "q": [
+        "購買產品後，麥廸會提供售後服務嗎？",
+        "Does MEDii provide after-sales service?",
+        "购买产品后，麦廸会提供售后服务吗？"
+      ],
+      "a": [
+        "會。除了銷售產品，麥廸亦為客戶提供完善的售後服務，包括美容培訓、維修保養及宣傳推廣，以及市場營銷諮詢，協助客戶分析市場走勢、制定相應策略。我們代理的所有儀器均有一年免費原廠保養。",
+        "Yes. Beyond selling equipment, MEDii provides full after-sales service: beauty training, repair and maintenance, promotional support, and marketing consultation to help you read market trends and plan accordingly. All equipment we distribute carries a one-year free warranty from the original manufacturer.",
+        "会。除了销售产品，麦廸也为客户提供完善的售后服务，包括美容培训、维修保养及宣传推广，以及市场营销咨询，协助客户分析市场走势、制定相应策略。我们代理的所有仪器均有一年免费原厂保修。"
+      ]
+    },
+    {
+      "q": [
+        "除了美容儀器，麥廸還有甚麼類型的產品？",
+        "Apart from beauty equipment, what else does MEDii supply?",
+        "除了美容仪器，麦廸还有什么类型的产品？"
+      ],
+      "a": [
+        "除了醫學美容儀器，我們亦代理智能抗疫消毒用品、建築測量用品及土木工程儀器等。產品多元化，歡迎向我們查詢了解。",
+        "As well as medical aesthetic equipment, we distribute smart disinfection products, construction testing supplies and civil engineering instruments. The range is broad, so please ask us for details.",
+        "除了医学美容仪器，我们也代理智能抗疫消毒用品、建筑测量用品及土木工程仪器等。产品多元化，欢迎向我们查询了解。"
+      ]
+    },
+    {
+      "q": [
+        "麥廸科技有限公司的位置在哪？",
+        "Where is MEDii Technology Limited located?",
+        "麦廸科技有限公司的位置在哪？"
+      ],
+      "a": [
+        "我們位於九龍尖沙咀東部，鄰近尖東港鐵站，交通方便。辦事處地址：九龍尖沙咀東部麼地道 75 號南洋中心第一座 5 樓 502 室。",
+        "We are in Tsim Sha Tsui East, Kowloon, a short walk from East Tsim Sha Tsui MTR station. Office address: Office 502, 5/F, Tower 1, South Seas Centre, 75 Mody Road, Tsim Sha Tsui East, Kowloon.",
+        "我们位于九龙尖沙咀东部，邻近尖东港铁站，交通方便。办事处地址：九龙尖沙咀东部么地道 75 号南洋中心第一座 5 楼 502 室。"
+      ]
+    },
+    {
+      "q": [
+        "麥廸科技有限公司的辦公時間是？",
+        "What are MEDii’s office hours?",
+        "麦廸科技有限公司的办公时间是？"
+      ],
+      "a": [
+        "星期一至五上午 9:30 至下午 6:30，星期六上午 10:00 至下午 1:00；星期日及公眾假期休息。",
+        "Monday to Friday 9:30 am – 6:30 pm, Saturday 10:00 am – 1:00 pm. Closed on Sundays and public holidays.",
+        "星期一至五上午 9:30 至下午 6:30，星期六上午 10:00 至下午 1:00；星期日及公众假期休息。"
+      ]
+    },
+    {
+      "q": [
+        "我是零售顧客，可以購買 OxygenCeuticals 護膚品嗎？",
+        "I am a retail customer. Can I buy OxygenCeuticals skincare?",
+        "我是零售顾客，可以购买 OxygenCeuticals 护肤品吗？"
+      ],
+      "a": [
+        "本網站面向美容院及專業機構。零售顧客請前往 OxygenCeuticals 香港網站選購：",
+        "This site serves salons and professional practices. Retail customers can buy from the OxygenCeuticals Hong Kong website:",
+        "本网站面向美容院及专业机构。零售顾客请前往 OxygenCeuticals 香港网站选购："
+      ],
+      "link": {
+        "url": "https://oxygenceuticals.com.hk/",
+        "text": "oxygenceuticals.com.hk"
+      }
+    },
+    {
+      "q": [
+        "如何索取報價？",
+        "How do I request a quote?",
+        "如何索取报价？"
+      ],
+      "a": [
+        "在產品頁按心形圖示收藏合適的型號，再到「收藏清單」填寫查詢表格，一次過查詢多個型號。您亦可直接電郵 sales@medii.com.hk 或致電 +852 2722 6181。",
+        "Tap the heart on any product to save it, then open Saved and fill in the enquiry form to ask about several models at once. You can also email sales@medii.com.hk or call +852 2722 6181.",
+        "在产品页按心形图标收藏合适的型号，再到「收藏清单」填写查询表格，一次查询多个型号。您也可直接电邮 sales@medii.com.hk 或致电 +852 2722 6181。"
+      ]
+    }
+  ],
+  "whatsapp": {
+    "sales": "85296370819"
+  }
+}

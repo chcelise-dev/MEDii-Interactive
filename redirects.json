@@ -1,0 +1,251 @@
+{
+  "_note": "Preserve the original URLs. These routes serve their corresponding page, without a redirect.",
+  "pages": [
+    {
+      "n": 1,
+      "from": "/",
+      "to": "/",
+      "title": "主頁"
+    },
+    {
+      "n": 2,
+      "from": "/韓國醫美儀器/",
+      "to": "/韓國醫美儀器/",
+      "title": "韓國醫美儀器"
+    },
+    {
+      "n": 3,
+      "from": "/韓國醫美儀器/waybalm-3d毀滅線雕儀/",
+      "to": "/韓國醫美儀器/waybalm-3d毀滅線雕儀/",
+      "title": "WayBalm 3D毀滅線雕儀"
+    },
+    {
+      "n": 4,
+      "from": "/韓國醫美儀器/plami-tri-黑魔后/",
+      "to": "/韓國醫美儀器/plami-tri-黑魔后/",
+      "title": "Plami-Tri 黑魔后"
+    },
+    {
+      "n": 5,
+      "from": "/韓國醫美儀器/astrodome-光子注氧太空罩/",
+      "to": "/韓國醫美儀器/astrodome-光子注氧太空罩/",
+      "title": "Astrodome 光子注氧太空罩"
+    },
+    {
+      "n": 6,
+      "from": "/韓國醫美儀器/bellasonic-2x-plus-細胞修復/",
+      "to": "/韓國醫美儀器/bellasonic-2x-plus-細胞修復/",
+      "title": "Bellasonic 2X Plus 細胞修復"
+    },
+    {
+      "n": 7,
+      "from": "/韓國醫美儀器/deepwave-叮叮微波溶脂/",
+      "to": "/韓國醫美儀器/deepwave-叮叮微波溶脂/",
+      "title": "Deepwave 叮叮微波溶脂"
+    },
+    {
+      "n": 8,
+      "from": "/韓國醫美儀器/celleon-insonic-細胞修復/",
+      "to": "/韓國醫美儀器/celleon-insonic-細胞修復/",
+      "title": "Celleon | Insonic 細胞修復"
+    },
+    {
+      "n": 9,
+      "from": "/韓國醫美儀器/hipro-皇牌hifu系列/",
+      "to": "/韓國醫美儀器/hipro-皇牌hifu系列/",
+      "title": "Hipro 皇牌HIFU系列"
+    },
+    {
+      "n": 10,
+      "from": "/韓國醫美儀器/plami-無痕填充/",
+      "to": "/韓國醫美儀器/plami-無痕填充/",
+      "title": "Plami 無痕填充"
+    },
+    {
+      "n": 11,
+      "from": "/韓國醫美儀器/apollo-duet-cool-relax-深層導入/",
+      "to": "/韓國醫美儀器/apollo-duet-cool-relax-深層導入/",
+      "title": "Apollo Duet & Cool Relax 深層導入"
+    },
+    {
+      "n": 12,
+      "from": "/韓國醫美儀器/sponge-aqua-pro-漩渦淨化/",
+      "to": "/韓國醫美儀器/sponge-aqua-pro-漩渦淨化/",
+      "title": "SPONGE & Aqua Pro 漩渦淨化"
+    },
+    {
+      "n": 13,
+      "from": "/韓國醫美儀器/bio-x-膠原逆齡槍/",
+      "to": "/韓國醫美儀器/bio-x-膠原逆齡槍/",
+      "title": "Bio-X 膠原逆齡槍"
+    },
+    {
+      "n": 14,
+      "from": "/韓國醫美儀器/micool-s-冷凍溶脂/",
+      "to": "/韓國醫美儀器/micool-s-冷凍溶脂/",
+      "title": "Micool-S 冷凍溶脂"
+    },
+    {
+      "n": 15,
+      "from": "/韓國醫美儀器/procare-xp-增肌減脂/",
+      "to": "/韓國醫美儀器/procare-xp-增肌減脂/",
+      "title": "ProCare XP 增肌減脂"
+    },
+    {
+      "n": 16,
+      "from": "/韓國醫美儀器/gold-therapy-黃金銅離子/",
+      "to": "/韓國醫美儀器/gold-therapy-黃金銅離子/",
+      "title": "Gold Therapy 黃金銅離子"
+    },
+    {
+      "n": 17,
+      "from": "/韓國醫美儀器/yozum-肌能再生儀/",
+      "to": "/韓國醫美儀器/yozum-肌能再生儀/",
+      "title": "YOZUM 肌能再生儀"
+    },
+    {
+      "n": 18,
+      "from": "/韓國醫美儀器/accuniq-體脂分析磅/",
+      "to": "/韓國醫美儀器/accuniq-體脂分析磅/",
+      "title": "Accuniq 體脂分析磅"
+    },
+    {
+      "n": 19,
+      "from": "/韓國醫美儀器/miin-蜂巢激光/",
+      "to": "/韓國醫美儀器/miin-蜂巢激光/",
+      "title": "Miin 蜂巢激光"
+    },
+    {
+      "n": 20,
+      "from": "/韓國醫美儀器/aroma-激光除毛/",
+      "to": "/韓國醫美儀器/aroma-激光除毛/",
+      "title": "Aroma 激光除毛"
+    },
+    {
+      "n": 21,
+      "from": "/韓國醫美儀器/pentagon-grand-點陣激光/",
+      "to": "/韓國醫美儀器/pentagon-grand-點陣激光/",
+      "title": "Pentagon Grand 點陣激光"
+    },
+    {
+      "n": 22,
+      "from": "/韓國醫美儀器/g-slim-脫疣脫癦/",
+      "to": "/韓國醫美儀器/g-slim-脫疣脫癦/",
+      "title": "G Slim 脫疣脫癦"
+    },
+    {
+      "n": 23,
+      "from": "/韓國醫美儀器/laser-pen-脫癦筆/",
+      "to": "/韓國醫美儀器/laser-pen-脫癦筆/",
+      "title": "Laser Pen 脫癦筆"
+    },
+    {
+      "n": 24,
+      "from": "/建築測量/",
+      "to": "/建築測量/",
+      "title": "建築測量"
+    },
+    {
+      "n": 25,
+      "from": "/建築測量/ele-international/",
+      "to": "/建築測量/ele-international/",
+      "title": "ELE International"
+    },
+    {
+      "n": 26,
+      "from": "/建築測量/ele-international/ele-壓磚機-混凝土測試/",
+      "to": "/建築測量/ele-international/ele-壓磚機-混凝土測試/",
+      "title": "ELE 壓磚機 | 混凝土測試"
+    },
+    {
+      "n": 27,
+      "from": "/建築測量/ele-international/土壤測試/",
+      "to": "/建築測量/ele-international/土壤測試/",
+      "title": "土壤測試"
+    },
+    {
+      "n": 28,
+      "from": "/建築測量/ele-international/水泥測試/",
+      "to": "/建築測量/ele-international/水泥測試/",
+      "title": "水泥測試"
+    },
+    {
+      "n": 29,
+      "from": "/建築測量/ele-international/骨料測試/",
+      "to": "/建築測量/ele-international/骨料測試/",
+      "title": "骨料測試"
+    },
+    {
+      "n": 30,
+      "from": "/建築測量/其他土木工程儀器/",
+      "to": "/建築測量/其他土木工程儀器/",
+      "title": "其他土木工程儀器"
+    },
+    {
+      "n": 31,
+      "from": "/教育器材/",
+      "to": "/教育器材/",
+      "title": "教育器材"
+    },
+    {
+      "n": 32,
+      "from": "/教育器材/充電櫃-charging-cabinet/",
+      "to": "/教育器材/充電櫃-charging-cabinet/",
+      "title": "充電櫃 Charging Cabinet"
+    },
+    {
+      "n": 33,
+      "from": "/教育器材/充電車-charging-trolley/",
+      "to": "/教育器材/充電車-charging-trolley/",
+      "title": "充電車 Charging Trolley"
+    },
+    {
+      "n": 34,
+      "from": "/教育器材/輕便充電-easy-charging/",
+      "to": "/教育器材/輕便充電-easy-charging/",
+      "title": "輕便充電 Easy Charging"
+    },
+    {
+      "n": 35,
+      "from": "/教育器材/充電及同步-charge-sync/",
+      "to": "/教育器材/充電及同步-charge-sync/",
+      "title": "充電及同步 Charge & Sync"
+    },
+    {
+      "n": 36,
+      "from": "/衛生健康/",
+      "to": "/衛生健康/",
+      "title": "衛生健康"
+    },
+    {
+      "n": 37,
+      "from": "/衛生健康/體脂分析-體脂磅/",
+      "to": "/衛生健康/體脂分析-體脂磅/",
+      "title": "體脂分析｜體脂磅"
+    },
+    {
+      "n": 38,
+      "from": "/衛生健康/鼻腔激光治療儀-鼻機/",
+      "to": "/衛生健康/鼻腔激光治療儀-鼻機/",
+      "title": "鼻腔激光治療儀｜鼻機"
+    },
+    {
+      "n": 39,
+      "from": "/衛生健康/手術排煙器-吸煙機/",
+      "to": "/衛生健康/手術排煙器-吸煙機/",
+      "title": "手術排煙器｜吸煙機"
+    },
+    {
+      "n": 40,
+      "from": "/關於麥廸/",
+      "to": "/關於麥廸/",
+      "title": "關於麥廸"
+    },
+    {
+      "n": 41,
+      "from": "/聯絡我們/",
+      "to": "/聯絡我們/",
+      "title": "聯絡我們"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "AstrodomeFacial O₂ PLUS⁺": {
+    "url": "韓國醫美儀器/astrodome-光子注氧太空罩/",
+    "material": [
+      "真人紅、藍、紫光照片。28 秒為系列示範，21 秒為 PLUS⁺ 機身與霧氣。",
+      "Client photos in three colours. The 28-second clip shows the series in use. The 21-second clip shows the PLUS⁺ unit and mist."
+    ],
+    "sources": {
+      "O₂ PLUS⁺": "https://oxygenceuticals.com.hk/pages/machine-astrodomefacial-o2-plus",
+      "AstrodomeFacial": "https://oxygenceuticals.com.hk/pages/machine-astrodomefacial"
+    }
+  },
+  "ALL TUNE": {
+    "url": "tune.html",
+    "material": [
+      "品牌單張的面頰和額頭操作照。未採用標有其他產品名的影片。",
+      "Cheek and forehead photographs from the product sheet. An ambiguously branded video was excluded."
+    ],
+    "sources": {
+      "OxygenCeuticals": "https://oxygenceuticals.com.hk/pages/machine-all-tune"
+    }
+  },
+  "WayBalm": {
+    "url": "韓國醫美儀器/waybalm-3d毀滅線雕儀/",
+    "material": [
+      "大腿及小腿實拍，取自麥廸單張第 3 頁。",
+      "Thigh and calf photographs, page 3 of the MEDii leaflet."
+    ],
+    "sources": {
+      "MEDii PDF": "https://storage.e.jimdo.com/file/e3d976dc-6bef-4a8f-9ea5-4b023b5d036f/Waybalm%20%E5%82%B3%E5%96%AE.pdf"
+    }
+  },
+  "Apollo Duet": {
+    "url": "韓國醫美儀器/apollo-duet-cool-relax-深層導入/",
+    "material": [
+      "額頭護理照片及產品影片。Cool Relax 另列，未共用示範。",
+      "Forehead photograph and product film. Not assigned to Cool Relax."
+    ],
+    "sources": {
+      "MEDii PDF": "https://storage.e.jimdo.com/file/c15273b9-b702-48bd-9c45-1c1d9cb49c04/Apollp%20Duet%202021.pdf",
+      "OxygenCeuticals": "https://oxygenceuticals.com.hk/pages/machine-apollo-duet"
+    }
+  },
+  "VOL DERM SPONGE": {
+    "url": "韓國醫美儀器/sponge-aqua-pro-漩渦淨化/",
+    "material": [
+      "美容中心的公開面部護理示範。未套用到 Aqua Pro。",
+      "Public spa facial demonstration. No match claimed for Aqua Pro."
+    ],
+    "sources": {
+      "BABOR Beauty Spa Riga": "https://www.youtube.com/watch?v=ghdW50F99Dw"
+    }
+  },
+  "Aroma Grand": {
+    "url": "韓國醫美儀器/aroma-激光除毛/",
+    "material": [
+      "手臂下方操作示範。型號見麥廸單張第 2 頁。",
+      "Underarm demonstration. The model is named on page 2 of the MEDii sheet."
+    ],
+    "sources": {
+      "Daeju Meditech": "https://www.youtube.com/watch?v=b9ILsWVytg8",
+      "MEDii PDF": "https://storage.e.jimdo.com/file/90fe431b-fba8-4a16-8ab0-8a14053186b7/2021%20Aroma%20%E5%96%AE%E5%BC%B5.pdf"
+    }
+  },
+  "Pentagon Grand": {
+    "url": "韓國醫美儀器/pentagon-grand-點陣激光/",
+    "material": [
+      "原廠點陣激光操作片段。",
+      "Manufacturer’s fractional laser demonstration."
+    ],
+    "sources": {
+      "Daeju Meditech": "https://www.youtube.com/watch?v=1OZvMIUCMOE"
+    }
+  },
+  "Comalgum CM-WH22": {
+    "url": "衛生健康/鼻腔激光治療儀-鼻機/",
+    "material": [
+      "品牌影片及原廠規格表。影片按系列列出。",
+      "Brand film for the Comalgum range and original model-specific specification."
+    ],
+    "sources": {
+      "Optowell": "https://www.youtube.com/watch?v=lFHcmf9OpNo",
+      "CM-WH22 PDF": "https://storage.e.jimdo.com/file/693d46e0-a54d-4f21-81d1-300fa7d21004/Comalgum%20specification.pdf"
+    }
+  },
+  "ACCUNIQ BC380": {
+    "url": "韓國醫美儀器/accuniq-體脂分析磅/",
+    "material": [
+      "量度示範。未當作 i35 影片。",
+      "Measurement demonstration for BC380 only."
+    ],
+    "sources": {
+      "Progeo Medical": "https://www.youtube.com/watch?v=Y_lmpgH2RzY"
+    }
+  },
+  "ProCare XP": {
+    "url": "韓國醫美儀器/procare-xp-增肌減脂/",
+    "material": [
+      "產品影片，介紹不同手柄。",
+      "Product film showing the applicator range."
+    ],
+    "sources": {
+      "서린메디케어": "https://www.youtube.com/watch?v=a6838yjd3I4"
+    }
+  },
+  "Bellasonic 2X Plus": {
+    "url": "韓國醫美儀器/bellasonic-2x-plus-細胞修復/",
+    "material": [
+      "原廠產品介紹。",
+      "Manufacturer’s product film."
+    ],
+    "sources": {
+      "LTRA GLOBAL": "https://www.youtube.com/watch?v=pNbi45EEBZQ"
+    }
+  },
+  "CELLEON": {
+    "url": "韓國醫美儀器/celleon-insonic-細胞修復/",
+    "material": [
+      "技術短片，未當作 INSONIC 操作片。",
+      "Technology short, specific to CELLEON. No INSONIC demonstration implied."
+    ],
+    "sources": {
+      "ULINK WORLD KORUST": "https://www.youtube.com/watch?v=CBqZ4W6BEo0"
+    }
+  },
+  "MiCool-S": {
+    "url": "韓國醫美儀器/micool-s-冷凍溶脂/",
+    "material": [
+      "醫生介紹護理部位。",
+      "Physician’s overview of treatment areas."
+    ],
+    "sources": {
+      "林上立醫師": "https://www.youtube.com/watch?v=f6TPyqNbr8Q"
+    }
+  },
+  "MIIN": {
+    "url": "韓國醫美儀器/miin-蜂巢激光/",
+    "material": [
+      "原廠機身及手柄影片。",
+      "Product and handpiece film."
+    ],
+    "sources": {
+      "OxygenCeuticals": "https://oxygenceuticals.com.hk/pages/machine-miin-laser"
+    }
+  },
+  "Plami-Tri": {
+    "url": "韓國醫美儀器/plami-tri-黑魔后/",
+    "material": [
+      "手柄近照。白色 PLAMI 為另一機型。",
+      "Handpiece close-up. The white PLAMI is a separate unit."
+    ],
+    "sources": {
+      "MEDii PDF": "https://storage.e.jimdo.com/file/facd4fbd-a0bb-4e04-90ed-e3f3b206bf71/Plami%20Tri%20%E5%82%B3%E5%96%AE.pdf"
+    }
+  },
+  "PLAMI": {
+    "url": "韓國醫美儀器/plami-無痕填充/",
+    "material": [
+      "手柄及面板圖片。",
+      "Handpieces and control panel."
+    ],
+    "sources": {
+      "MEDii PDF": "https://storage.e.jimdo.com/file/1af52438-0cf7-47e5-ad52-66fed4230ccc/Plami%20poster.pdf"
+    }
+  },
+  "Hipro V15": {
+    "url": "韓國醫美儀器/hipro-皇牌hifu系列/",
+    "material": [
+      "麥廸橫幅及輸出模式介紹。未使用 V 或 Q 的操作片。",
+      "MEDii artwork and mode description. No V or Q footage used."
+    ],
+    "sources": {
+      "MEDii": "https://www.mediihk.com/%E9%9F%93%E5%9C%8B%E9%86%AB%E7%BE%8E%E5%84%80%E5%99%A8/hipro-%E7%9A%87%E7%89%8Chifu%E7%B3%BB%E5%88%97/"
+    }
+  },
+  "Deepwave": {
+    "url": "韓國醫美儀器/deepwave-叮叮微波溶脂/",
+    "material": [
+      "接觸面示意圖。",
+      "Applicator illustration."
+    ],
+    "sources": {
+      "MEDii PDF": "https://storage.e.jimdo.com/file/9a03a2f4-ecba-4bef-9bbd-97aab2d3be4f/volderm_deepwave%202025%20%E4%B8%AD%E6%96%87.pdf"
+    }
+  },
+  "Bio-X": {
+    "url": "韓國醫美儀器/bio-x-膠原逆齡槍/",
+    "material": [
+      "探頭示意圖。",
+      "Applicator illustration."
+    ],
+    "sources": {
+      "MEDii PDF": "https://storage.e.jimdo.com/file/f9629434-bf24-46ff-b651-71a59250aadf/Bio-X.pdf"
+    }
+  },
+  "Gold Therapy": {
+    "url": "韓國醫美儀器/gold-therapy-黃金銅離子/",
+    "material": [
+      "手柄特寫。",
+      "Handpiece close-up."
+    ],
+    "sources": {
+      "MEDii PDF": "https://storage.e.jimdo.com/file/91db8c8b-aa60-42ae-94bd-6e760054b22c/Gold%20Therapy.pdf"
+    }
+  },
+  "YOZUM": {
+    "url": "韓國醫美儀器/yozum-肌能再生儀/",
+    "material": [
+      "手柄接觸點示意圖。",
+      "Contact illustration."
+    ],
+    "sources": {
+      "MEDii PDF": "https://storage.e.jimdo.com/file/470f31f1-bbcb-412d-9059-3cb9aec35662/YOZUM%20Therapy.pdf"
+    }
+  },
+  "Cosmo Pulse": {
+    "url": "韓國醫美儀器/g-slim-脫疣脫癦/",
+    "material": [
+      "原站選單寫 G Slim，內文和單張標示 Cosmo Pulse。僅展示後者的手柄，未把兩者當作同型號。",
+      "The original menu says G Slim, while the page and leaflet identify Cosmo Pulse. Only the latter’s handpiece is illustrated."
+    ],
+    "sources": {
+      "MEDii PDF": "https://storage.e.jimdo.com/file/016d913c-c087-4627-ae45-135d7bab03f5/co2%20laser%202021%20poster.pdf"
+    }
+  },
+  "Infrared Laser Pen": {
+    "url": "韓國醫美儀器/laser-pen-脫癦筆/",
+    "material": [
+      "探頭配件照片。",
+      "Accessory photograph."
+    ],
+    "sources": {
+      "MEDii PDF": "https://storage.e.jimdo.com/file/f43469ae-300f-42a6-a96a-6c0ad3735aec/2021%20laser%20pen%20%E5%96%AE%E5%BC%B5.pdf"
+    }
+  },
+  "Homepage": {
+    "Hipro V15": "https://storage.e.jimdo.com/image/228863533/3b284221-1bdc-4005-85c7-813512016314.png",
+    "PLAMI": "https://storage.e.jimdo.com/image/309096957/76392864-ba6e-4e62-a1a8-c0087241df90.jpg",
+    "CELLEON": "https://storage.e.jimdo.com/image/228876039/08021f24-033e-47a4-acaf-e85e089f492b.png",
+    "ProCare XP": "https://storage.e.jimdo.com/image/228862063/97a750bd-cad5-46c0-97a8-2e7ca01e6bd8.png",
+    "ELE International": "https://storage.e.jimdo.com/image/550024685/5079fbae-7330-4a47-b877-29995f52f8b2.png",
+    "Charge & Sync": "https://storage.e.jimdo.com/image/228888581/7ab68e5c-7c74-4ea5-83bc-b74c59f03eed.png"
+  }
+}

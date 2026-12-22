@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-Hans" data-font="3"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>系列设计对照 · MEDii</title>
+<link rel="icon" href="../assets/logo.webp"><link rel="stylesheet" href="../style.css">
+<style>
+
+.prev{padding:clamp(56px,7vw,104px) 0 0;background:#fff}
+html[data-layout="c"] .prev{padding-bottom:clamp(56px,7vw,104px)}
+.prev .section-head{margin-bottom:clamp(20px,2.4vw,32px)}
+.prev-row{display:flex;gap:clamp(14px,1.6vw,24px)}
+.prev-row+.prev-row{margin-top:clamp(20px,2.4vw,32px)}
+.prev-item{flex:var(--ar,3.2) 1 0%;min-width:0;display:block;color:var(--ink)}
+.prev-item img{width:100%;height:auto;border-radius:6px;background:var(--pale);box-shadow:0 0 0 1px var(--line);transition:box-shadow .3s}
+.prev-item:hover img{box-shadow:0 0 0 1px var(--line),0 18px 36px -22px rgba(10,27,53,.55)}
+.prev-cap{display:flex;align-items:baseline;gap:6px 12px;flex-wrap:wrap;padding:12px 2px 0;line-height:1.45}
+.prev-cap strong{font-size:.98rem;font-weight:600;letter-spacing:.01em;transition:color .3s}
+.prev-cap small{flex:1;min-width:0;font-size:.82rem;color:var(--muted)}
+.prev-cap svg{align-self:center;margin-left:auto;width:18px;height:18px;transition:transform .3s,color .3s}
+.prev-item:hover .prev-cap strong,.prev-item:hover .prev-cap svg{color:var(--red)}
+.prev-item:hover .prev-cap svg{transform:translateX(5px)}
+@media(max-width:760px){.prev-row{flex-direction:column;gap:20px}.prev-row+.prev-row{margin-top:20px}.prev-item{flex:none}.prev-cap small{flex-basis:100%}.prev-cap svg{display:none}}
+@media(prefers-reduced-motion:reduce){.prev-item img,.prev-cap strong,.prev-cap svg{transition:none}}
+
+
+body{padding-bottom:45px}
+.compare{position:sticky;top:0;background:rgba(255,255,255,.97);z-index:20;border-bottom:1px solid #d8e2f1}
+.compare .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.compare a{display:flex;gap:14px;align-items:center;font-size:14px;font-weight:500}
+.compare a:hover{color:var(--blue)}
+.compare .tabs{display:flex;align-items:center;background:#eff4fa;border-radius:28px;padding:3px}
+.compare button{padding:8px 23px;font-size:14px;font-weight:500;border-radius:23px;white-space:nowrap}
+.compare button[aria-pressed=true]{background:var(--ink);color:#fff}
+.compare select{border:1px solid var(--line);border-radius:5px;background:#fff;font-size:14px;min-height:38px;padding:0 6px}
+main .ob,main .prev{padding:clamp(25px,3vw,46px) 0 0}
+main .section-head h1{font-size:clamp(26px,3.4vw,48px);letter-spacing:-.03em}
+@media(max-width:640px){.compare .back-label{display:none}.compare .wrap{gap:5px}.compare img{width:34px}.compare button{font-size:13px;padding:7px 12px}.compare select{font-size:12px;padding:0 2px;max-width:76px}.compare .wrap{width:92%}}
+</style></head><body>
+<nav class="compare" aria-label="系列设计对照"><div class="wrap">
+<a href="../cn-index.html?layout=a&amp;banner=3&amp;font=3&amp;doors=3#collections" aria-label="返回互动首页"><img width="44" height="44" src="../assets/logo.webp" alt="MEDii"><span class="back-label">返回互动首页</span></a>
+<div role="group" class="tabs" aria-label="系列设计对照">
+<button type="button" aria-pressed="false" data-version="before">原版</button>
+<button type="button" aria-pressed="true" data-version="after">新版</button>
+</div>
+<select aria-label="语言"><option value="collections.html">繁體中文</option><option value="en-collections.html">English</option><option value="cn-collections.html" selected>简体中文</option></select></div></nav>
+<main><section class="ob" id="collections" aria-labelledby="collections-title">
+  <div class="wrap">
+    <header class="section-head"><h1 id="collections-title">重点产品系列</h1></header>
+    <div class="ob-row">      <a class="ob-item" href="../cn-hipro.html" data-range="hipro-v15">
+        <div class="ob-cap">
+          <span class="ob-kind">面部及身体护理</span>
+          <h3 lang="en">Hipro V15</h3>
+          <span class="ob-label">高强度聚焦超声波（HIFU）</span><span class="ob-desc">15 种深度，从 1.5 至 13 mm</span>
+          <span class="ob-go">查看详情</span>
+        </div>
+        <div class="ob-art" aria-hidden="true"><span class="ob-light"></span><span class="ob-portrait"><svg class="ob-print ob-face" viewBox="225 19 91 112" aria-hidden="true" focusable="false"><defs><clipPath id="medii-crop-face"><path clip-rule="evenodd" d="M226 106Q229 102 244 99L248 97Q249 90 248 80L249 74Q245 63 249 62L253 63Q253 56 258 48L260 39Q268 16 287 21C306 24 308 45 302 57L299 61Q300 68 295 70Q296 77 290 78L288 89Q291 96 299 97L312 100L313 119Q304 131 276 130Q247 131 226 106Z"/></clipPath></defs><image x="0" y="0" width="880" height="276.4" href="../assets/banners/hipro-v15.webp" clip-path="url(#medii-crop-face)" preserveAspectRatio="none"/></svg></span><svg class="ob-print ob-hipro" viewBox="301 30 126 238" aria-hidden="true" focusable="false"><defs><clipPath id="medii-crop-hipro"><path clip-rule="evenodd" d="M315.5 62L336.5 32L378.7 32L381.4 36L380.2 43.8L394.5 44L396.8 52L406.4 60.9L412.5 76Q415.2 85.8 408.2 85.7L408.4 92.2L414.9 93.7L414.5 99L412 100L412 130C408 133 404 142 396.3 161C391.5 176 393.4 191 400.7 193L406 193L409 191.8L412 192L412 214L424.4 216.5L424.3 221.8L420 224Q427 224 424 235Q423 240 417 238Q411 239 410.6 235L410.8 226L379 240L372.6 246.5Q381 249 377.4 261Q374 265.9 369 264Q359 264.4 360 257L362 248.4L325 236.2L320.6 235Q324 239 319 245.7Q314 251 309.5 248Q300 247 306 233L303 231L303 226L317.3 221L317 196Q294 152 311 106L317.6 97.8L318.4 92L320 70ZM315.8 189Q303 148 312 113L315.6 105Z"/></clipPath></defs><image x="0" y="0" width="880" height="276.4" href="../assets/banners/hipro-v15.webp" clip-path="url(#medii-crop-hipro)" preserveAspectRatio="none"/></svg></div>
+      </a>
+      <a class="ob-item" href="../cn-beauty.html" data-range="plami">
+        <div class="ob-cap">
+          <span class="ob-kind">面部护理</span>
+          <h3 lang="en">Plami</h3>
+          <span class="ob-label">等离子及双频超声波仪</span><span class="ob-desc">两支手柄可同时使用</span>
+          <span class="ob-go">浏览系列</span>
+        </div>
+        <div class="ob-art" aria-hidden="true"><span class="ob-light"></span><svg class="ob-print ob-plami" viewBox="85 49 315 322" aria-hidden="true" focusable="false"><defs><clipPath id="medii-crop-plami"><path clip-rule="evenodd" d="M87 195L98.3 136L98.5 99L93.3 95.5L99.7 68.8L114 70L116 57Q116.5 51 121.7 51.7L183.8 60Q194 60 195.3 68.4L195.6 77L246.4 85.1Q253 86 253.4 94L258.2 134.6L272 116C281 108 298 104 312 108C337 111 368 136 351.5 177.5C361.6 202 342.5 227.7 318 226.8Q316 252 329 260L352 277Q368 278 381 283Q401 292 396 317L380 366L171 367Q181 321 190 291Q198 268 223 270L220 254L218 244L224 233Q183 247 102.5 222.4Q89 216 87 195ZM257 234Q259 242 256 249L263 241L263 237ZM295 237L293 244L285 250L288 239Z"/></clipPath></defs><image x="0" y="0" width="880" height="393.2" href="../assets/banners/plami.webp" clip-path="url(#medii-crop-plami)" preserveAspectRatio="none"/></svg></div>
+      </a></div>
+<div class="ob-row">      <a class="ob-item" href="../cn-beauty.html" data-range="celleon">
+        <div class="ob-cap">
+          <span class="ob-kind">面部护理</span>
+          <h3 lang="en">Celleon</h3>
+          <span class="ob-label">双频超声波细胞修复仪</span><span class="ob-desc">DDU 双重动态超声波技术</span>
+          <span class="ob-go">浏览系列</span>
+        </div>
+        <div class="ob-art" aria-hidden="true"><span class="ob-light"></span><span class="ob-orbit"></span><img loading="lazy" decoding="async" alt="" class="ob-print ob-console" src="../assets/campaign/celleon-machine.webp"></div>
+      </a>
+      <a class="ob-item" href="../cn-procare.html" data-range="procare-xp">
+        <div class="ob-cap">
+          <span class="ob-kind">身体护理</span>
+          <h3 lang="en">ProCare XP</h3>
+          <span class="ob-label">空化及射频身体护理仪</span><span class="ob-desc">六合一，附面部及身体手柄</span>
+          <span class="ob-go">查看详情</span>
+        </div>
+        <div class="ob-art" aria-hidden="true"><span class="ob-light"></span><svg class="ob-print ob-fitness" viewBox="589 15 79 244" aria-hidden="true" focusable="false"><defs><clipPath id="medii-crop-fitness"><path clip-rule="evenodd" d="M616.1 16.5C644 16 665.8 36 665.8 69L665.7 181L660 192L661 196L664 188Q671 229 645 248L629.5 256Q613 226 609 210L607 209Q598 215 592 208L591 191Q591 184 594 181L599 137L602 70Q598 51 617 50L631 43L624 24L618 27L617 21ZM600 197L607 202L605 187L602 192Z"/></clipPath></defs><image x="0" y="0" width="880" height="276" href="../assets/banners/procare-xp.webp" clip-path="url(#medii-crop-fitness)" preserveAspectRatio="none"/></svg><svg class="ob-print ob-procare" viewBox="198 40 165 201" aria-hidden="true" focusable="false"><defs><clipPath id="medii-crop-procare"><path clip-rule="evenodd" d="M200.5 54Q201 49 216 49.3L225 50L225 46.9Q228 40.8 243 43.5L249 45.5Q256 39 270.5 44.6Q274 47.3 272 57L271 61L282 61L282.5 51Q282 48 288 46Q303 42.5 299 58L298 62L310 64.2L310 51.7Q311.5 46 318 49.3L318 67.5L324.3 70L337.3 162.8Q357 168 361.5 197.2L356 202.8L351 194.6L335 188.6L336 199Q316 243 291 237.5C267 234 235 208 216.9 183L216 188L211.5 187L209 112L207.3 108L208 82.4Q199 77 209 67Q198 66 200.5 54ZM220 131L233 123L228 100L226 112Q224 117 220 131Z"/></clipPath></defs><image x="0" y="0" width="880" height="276" href="../assets/banners/procare-xp.webp" clip-path="url(#medii-crop-procare)" preserveAspectRatio="none"/></svg></div>
+      </a></div>
+<div class="ob-row">      <a class="ob-item" href="../cn-testing.html" data-range="ele">
+        <div class="ob-cap">
+          <span class="ob-kind">建筑材料测试</span>
+          <h3 lang="en">ELE International</h3>
+          <span class="ob-label">混凝土、土壤、水泥及骨料测试仪器</span>
+          <span class="ob-go">浏览系列</span>
+        </div>
+        <div class="ob-art" aria-hidden="true"><span class="ob-light"></span><img loading="lazy" decoding="async" alt="" class="ob-print ob-bridge" src="../assets/project-hzmb.webp"><svg class="ob-crane" viewBox="0 0 300 270" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false"><path d="M57 259V51H68V259M51 51H74V28H51ZM57 28V5H68V28M57 5L9 32H225L68 5M51 42H9V32M74 42H225V32M12 32L22 42L32 32L42 42L51 32M75 32L85 42L95 32L105 42L115 32L125 42L135 32L145 42L155 32L165 42L175 32L185 42L195 32L205 42L215 32L225 42M152 42L160 58V81L141 102H180L160 81M168 42L160 58M57 6L68 17L57 28M57 51L68 62L57 73L68 84L57 95L68 106L57 117L68 128L57 139L68 150L57 161L68 172L57 183L68 194L57 205L68 216L57 227L68 238L57 249"/></svg><img loading="lazy" decoding="async" alt="" class="ob-print ob-press" src="../assets/26_19.webp"></div>
+      </a>
+      <a class="ob-item" href="../cn-education.html" data-range="charge-and-sync">
+        <div class="ob-cap">
+          <span class="ob-kind">教育设备</span>
+          <h3 lang="en">Charge &amp; Sync</h3>
+          <span class="ob-label">平板电脑、笔记本电脑及智能手机充电及同步设备</span>
+          <span class="ob-go">浏览系列</span>
+        </div>
+        <div class="ob-art" aria-hidden="true"><span class="ob-light"></span><svg class="ob-print ob-locker" viewBox="539 33 110 74" aria-hidden="true" focusable="false"><defs><clipPath id="medii-crop-locker"><path clip-rule="evenodd" d="M540 45Q540 36 548 36L604 35Q609 33 612 35L639 41L643 45L647 46L646 97L640 96L637 99L563 106Q556 105 555 101L542 89Q539 86 540 81Z"/></clipPath></defs><image x="0" y="0" width="880" height="276.4" href="../assets/banners/charge-and-sync.webp" clip-path="url(#medii-crop-locker)" preserveAspectRatio="none"/></svg><svg class="ob-print ob-case" viewBox="452 21 122 213" aria-hidden="true" focusable="false"><defs><clipPath id="medii-crop-case"><path clip-rule="evenodd" d="M453 29L516 22L518 60L520 62L520 74L517 74L519 98L530 121L566 154L565 180L557 183L555 187L552 187L546 189L569 216Q573 215 572 221Q570 226 556 231Q549 233 544 228L523 198L514 201L512 203L505 202L470 150Q462 150 467 141L470 140L464 87L460 83L458 69L460 68ZM526 197L547 225Q553 231 568 221L544 190Z"/></clipPath></defs><image x="0" y="0" width="880" height="276.4" href="../assets/banners/charge-and-sync.webp" clip-path="url(#medii-crop-case)" preserveAspectRatio="none"/></svg><svg class="ob-print ob-cart" viewBox="220 89 170 175" aria-hidden="true" focusable="false"><defs><clipPath id="medii-crop-cart"><path clip-rule="evenodd" d="M230 95Q230 93 234 93L324 91.5Q327 92 327 96L345 96Q347.5 96 347.5 100L347.5 111L350 115L389 117.5L388 239L343 236Q344 256 331 256Q321 254 331 239L333 236L327 234L257 240L252 246Q261 260 243 262Q231 258 242 243L242 232L237 231Q239 243 226 243Q217 237 229 227L229 108ZM258 108L258 114L290 114L290 111.4L292 111L292 105.5L258 106ZM301 105L301 112.5L328 111.2L330 105Z"/></clipPath></defs><image x="0" y="0" width="880" height="276.4" href="../assets/banners/charge-and-sync.webp" clip-path="url(#medii-crop-cart)" preserveAspectRatio="none"/></svg><img loading="lazy" decoding="async" alt="" class="ob-print ob-hub" src="../assets/original/medii-8de6d69760b56.png"></div>
+      </a></div>
+  </div>
+</section>
+<section class="prev" id="previous" hidden aria-label="重点产品系列">
+  <div class="wrap">
+    <header class="section-head">
+      <div>
+        
+        <h1>重点产品系列</h1>
+      </div>
+    </header>
+    <div class="prev-row">
+      <a class="prev-item" href="../cn-hipro.html" style="--ar:3.184">
+        <img src="../assets/banners/hipro-v15.webp" alt="Hipro V15 高强度聚焦超声波系统横幅" width="2200" height="691" loading="lazy">
+        <span class="prev-cap"><strong>Hipro V15</strong><small>高强度聚焦超声波仪</small><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prev-item" href="../cn-beauty.html" style="--ar:2.238">
+        <img src="../assets/banners/plami.webp" alt="Plami 等离子及双频混合超声波仪横幅" width="2200" height="983" loading="lazy">
+        <span class="prev-cap"><strong>Plami</strong><small>等离子及双频超声波仪</small><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+    <div class="prev-row">
+      <a class="prev-item" href="../cn-beauty.html" style="--ar:3.175">
+        <img src="../assets/banners/celleon.webp" alt="Celleon 双频超声波细胞修复仪横幅" width="2200" height="693" loading="lazy">
+        <span class="prev-cap"><strong>Celleon</strong><small>双频超声波细胞修复仪</small><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prev-item" href="../cn-procare.html" style="--ar:3.188">
+        <img src="../assets/banners/procare-xp.webp" alt="ProCare XP 身体护理仪横幅" width="2200" height="690" loading="lazy">
+        <span class="prev-cap"><strong>ProCare XP</strong><small>空化及射频身体护理仪</small><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+    <div class="prev-row">
+      <a class="prev-item" href="../cn-testing.html" style="--ar:2.839">
+        <img src="../assets/banners/ele.webp" alt="ELE International 建筑测量设备横幅" width="2200" height="775" loading="lazy">
+        <span class="prev-cap"><strong>ELE International</strong><small>土壤、混凝土、水泥及石料测试设备</small><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="prev-item" href="../cn-education.html" style="--ar:3.184">
+        <img src="../assets/banners/charge-and-sync.webp" alt="Charge &amp; Sync 充电及同步系列横幅" width="2200" height="691" loading="lazy">
+        <span class="prev-cap"><strong>Charge &amp; Sync</strong><small>平板电脑、笔记本电脑及智能手机充电及同步设备</small><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section></main>
+<script>
+function render(){
+const past=location.hash==='#before';
+document.getElementById('collections').hidden=past;
+document.getElementById('previous').hidden=!past;
+document.querySelectorAll('[data-version]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.version===(past?'before':'after'))));
+}
+document.querySelectorAll('[data-version]').forEach(button=>button.addEventListener('click',()=>{
+const links=[...document.querySelectorAll('main section:not([hidden]) a')],n=links.findIndex(a=>a.getBoundingClientRect().bottom>document.querySelector('nav').offsetHeight+10);
+const offset=links[n]?.getBoundingClientRect().top;
+history.replaceState(null,'','#'+button.dataset.version);render();
+const next=document.querySelectorAll('main section:not([hidden]) a')[n];
+if(next && offset!=null)scrollBy({top:next.getBoundingClientRect().top-offset,behavior:'instant'});
+}));
+document.querySelector('select').addEventListener('change',event=>location.href=event.target.value+location.hash);
+addEventListener('hashchange',render);render();
+</script></body></html>

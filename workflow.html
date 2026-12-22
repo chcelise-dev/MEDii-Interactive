@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MEDii 設計審閱 Design Review</title>
+<style>
+:root{--i:#0b1326;--c:#1d46d8;--p:#f3f7fe;--l:#d3def3;--m:#56637e}
+*{box-sizing:border-box;margin:0}
+body{font:15px/1.6 system-ui,"PingFang HK","Microsoft JhengHei",sans-serif;color:var(--i);background:var(--p)}
+main{max-width:1020px;margin:auto;padding:22px 18px 56px}
+a{color:var(--c)}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--i);padding-bottom:10px;font-weight:700;letter-spacing:.08em}
+button{font:inherit;border:1px solid var(--i);background:none;padding:2px 14px;border-radius:99px;cursor:pointer}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.15;margin:34px 0 10px}
+.ld{color:var(--m);max-width:44em}
+h2{font-size:21px;margin:46px 0 16px;display:flex;gap:12px;align-items:baseline;border-top:1px solid var(--l);padding-top:14px}
+h2 i{font:italic 15px Georgia,serif;color:var(--c)}
+.r{position:absolute;opacity:0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs label{padding:7px 14px;border:1px solid var(--l);border-radius:99px;background:#fff;cursor:pointer;font-weight:600}
+#ra:checked~.tabs [for=ra],#rb:checked~.tabs [for=rb],#rc:checked~.tabs [for=rc]{background:var(--i);color:#fff;border-color:var(--i)}
+.r:focus-visible~.tabs{outline:2px solid var(--c)}
+.v{display:none;grid-template-columns:1.7fr 1fr;gap:20px}
+#ra:checked~.va,#rb:checked~.vb,#rc:checked~.vc{display:grid}
+.f{background:#fff;border:1px solid var(--l);border-radius:12px;overflow:hidden;box-shadow:0 18px 40px -24px #0b132666;font-size:11px;line-height:1.35}
+.f small{color:var(--m)}
+.f u{text-decoration:none;background:var(--c);color:#fff;padding:2px 9px;border-radius:99px;display:inline-block;justify-self:start}
+.nv{display:flex;justify-content:space-between;padding:8px 12px;border-bottom:1px solid var(--l);color:var(--m)}
+.nv b{color:var(--i);letter-spacing:.1em}
+.ph{background:center/contain no-repeat;display:block}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;color:#fff;padding:18px;background:radial-gradient(circle at 76% 45%,#3158e6,transparent 46%),var(--i)}
+.hero h4{font-size:22px;line-height:1.1;margin:6px 0 10px}
+.hero small{color:#9db4ff}
+.hero .ph{min-height:170px}
+.ln{height:5px;width:75%;background:#ffffff40;border-radius:3px;margin:7px 0 12px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g3>div{background:var(--p);border-radius:8px;padding:9px;display:grid;gap:3px}
+.g3 .ph{height:46px}
+.tall .ph{height:120px}
+.sr{padding:18px 18px 4px;text-align:center}
+.sr h4{font-size:17px}
+.sb{display:flex;justify-content:space-between;align-items:center;border:2px solid var(--i);border-radius:99px;padding:4px 4px 4px 14px;margin:10px auto;max-width:330px;color:var(--m)}
+.ch span{border:1px solid var(--l);border-radius:99px;padding:1px 8px;margin:2px;display:inline-block}
+.ev{display:grid;grid-template-columns:1fr 1.5fr;gap:12px;background:var(--i);color:#fff;padding:12px;align-items:center}
+.ev small{color:#9db4ff}
+.ev .ph{height:74px;background-size:cover;border-radius:6px;background-color:#23304f}
+.nt{align-self:center}
+.nt h3{font-size:18px}
+.nt p{margin:8px 0}
+.nt b{color:var(--c);font-size:12px;letter-spacing:.08em;display:block}
+.tr{text-align:center}
+.tr>b{display:inline-block;background:var(--i);color:#fff;padding:6px 22px;border-radius:8px;position:relative}
+.tr>b:after,.br>div:before{content:"";position:absolute;left:50%;height:16px;border-left:2px solid var(--i)}
+.tr>b:after{top:100%}
+.br{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;border-top:2px solid var(--i);margin-top:16px}
+.br>div{padding-top:16px;position:relative;display:grid;gap:5px;align-content:start}
+.br>div:before{top:0}
+.br b{background:var(--c);color:#fff;border-radius:8px;padding:6px}
+.br span{background:#fff;border:1px solid var(--l);border-radius:8px;padding:4px;font-size:13px}
+ol{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+ol li{counter-increment:s;background:#fff;border:1px solid var(--l);border-radius:10px;padding:12px}
+ol li:before{content:counter(s,decimal-leading-zero);display:block;font:italic 20px Georgia,serif;color:var(--c)}
+.src p{display:grid;grid-template-columns:230px 1fr;gap:14px;padding:9px 0;border-bottom:1px solid var(--l)}
+.src a{word-break:break-all;font-size:13px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.k>div{background:#fff;border:1px solid var(--l);border-radius:10px;padding:16px}
+.k h3{font-size:16px;color:var(--c);margin-bottom:6px}
+ul{padding-left:18px}
+footer{margin-top:40px;font-size:13px;color:var(--m);border-top:2px solid var(--i);padding-top:10px}
+@media(max-width:700px){.v,.src p{grid-template-columns:1fr}.hero h4{font-size:17px}}
+ .f{min-width:0}.v{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.hero{background:linear-gradient(110deg,#edf5ff,#c4d6f6);color:var(--i)}.hero small{color:var(--c)}.g3>div{min-width:0}.tabs label{font-size:14px}.nv{gap:8px}@media(max-width:700px){.v{grid-template-columns:1fr}.hero h4{font-size:15px}.hero{padding:12px}.g3{gap:4px;padding:6px}.g3>div{padding:5px;overflow-wrap:anywhere}.nv{font-size:9px}.k{grid-template-columns:1fr}} </style>
+</head>
+<body>
+<main>
+<header><span data-en="MEDii · DESIGN REVIEW">MEDii · 設計審閱</span><button id="lg" onclick="L()">EN</button></header>
+<h1 data-en="Homepage design review">首頁方案設計審閱</h1>
+<p class="ld" data-en="By Fable. Compare three homepage designs, the site structure and pre-launch steps. All three are now in the local demo: switch between them with the Design preview bar at the top of the home page.">作者 Fable。比較三款首頁設計、網站結構及上線前步驟。三款方案均已製成本機示範版，可在示範首頁頂部的「設計預覽」列切換。</p>
+
+<h2><i>01</i><span data-en="Three homepage wireframes">三款首頁線框</span></h2>
+<div>
+<input class="r" type="radio" name="w" id="ra" checked><input class="r" type="radio" name="w" id="rb"><input class="r" type="radio" name="w" id="rc">
+<div class="tabs"><label for="ra" data-en="A Spotlight + 3 gates ✓">A 焦點儀器＋三大業務入口 ✓</label><label for="rb" data-en="B Three equal sectors">B 三行業等分</label><label for="rc" data-en="C Search first">C 搜尋優先</label></div>
+
+<div class="v va">
+<div class="f">
+<div class="nv"><b>MEDii</b><span>美容健康 · 建築測試 · 教育 · 目錄</span><span>報價草稿</span></div>
+<div class="hero"><div><small>焦點儀器 SPOTLIGHT</small><h4>AstrodomeFacial<br>O₂ PLUS⁺</h4><p>專業美容院儀器 · 香港代理</p><p class="ln"></p><a href="index.html?layout=a"><u>了解儀器 →</u></a></div><i class="ph" role="img" aria-label="AstrodomeFacial O₂ PLUS⁺" style="background-image:url(assets/astro.webp)"></i></div>
+<div class="g3"><div><i class="ph" style="background-image:url(assets/tri.webp)"></i><b>美容及健康</b><small>Beauty &amp; Health →</small></div><div><i class="ph" style="background-image:url(assets/26_19.webp)"></i><b>建築材料測試</b><small>Materials Testing →</small></div><div><i class="ph" style="background-image:url(assets/33_1.webp)"></i><b>教育</b><small>Education →</small></div></div>
+</div>
+<div class="nt"><h3 data-en="A — Interactive demo">A — 示範版本</h3>
+<p><b data-en="WHO">對象</b><span data-en="Salon owners and buyers in other sectors visiting for the first time.">首次到訪的美容院東主及其他行業買家。</span></p>
+<p><b data-en="TRADEOFF">取捨</b><span data-en="One machine fills the first screen. Construction and education buyers can use the header links.">單一儀器佔據首屏，建築及教育買家可從頁首直接進入所屬分類。</span></p>
+<a href="index.html?layout=a" data-en="Open demo, layout A →">開啟示範（版面 A）→</a></div>
+</div>
+
+<div class="v vb">
+<div class="f">
+<div class="nv"><b>MEDii</b><span>目錄 · 關於 · 展覽</span><span>報價草稿</span></div>
+<div class="g3 tall"><div><i class="ph" style="background-image:url(assets/way.webp)"></i><b>美容及健康</b><small>美容儀器 · 院線護膚 · 健康衛生</small><u>瀏覽</u></div><div><i class="ph" style="background-image:url(assets/26_19.webp)"></i><b>建築材料測試</b><small>混凝土及材料測試儀器</small><u>瀏覽</u></div><div><i class="ph" style="background-image:url(assets/33_1.webp)"></i><b>教育</b><small>充電及同步設備</small><u>瀏覽</u></div></div>
+</div>
+<div class="nt"><h3 data-en="B — Three equal industry panels">B — 三行業等分面板</h3>
+<p><b data-en="WHO">對象</b><span data-en="Procurement staff who already know their sector.">已清楚所屬行業的採購人員。</span></p>
+<p><b data-en="TRADEOFF">取捨</b><span data-en="Equal weight and the shortest path without a hero product, so weaker brand memory.">三行業份量均等、路徑最短。沒有主角產品，品牌記憶較弱。</span></p>
+<a href="index.html?layout=b" data-en="Open demo, layout B →">開啟示範（版面 B）→</a></div>
+</div>
+
+<div class="v vc">
+<div class="f">
+<div class="nv"><b>MEDii</b><span>行業 · 關於 · 伙伴</span><span>候選清單 2</span></div>
+<div class="sr"><h4>搜尋儀器、型號或用途</h4><div class="sb">⌕ AstrodomeFacial…<u>搜尋</u></div><div class="ch"><span>美容儀器</span><span>混凝土測試</span><span>教育器材</span></div></div>
+<div class="g3 g4"><div><i class="ph" style="background-image:url(assets/astro.webp)"></i><small>O₂ PLUS⁺</small></div><div><i class="ph" style="background-image:url(assets/way.webp)"></i><small>美容</small></div><div><i class="ph" style="background-image:url(assets/tri.webp)"></i><small>美容</small></div><div><i class="ph" style="background-image:url(assets/26_19.webp)"></i><small>測試</small></div></div>
+<div class="ev"><i class="ph" style="background-image:url(assets/about_2.webp)"></i><div><small>展覽 EVENTS</small><br><b>第 20 屆 Sisters BeautyPro 2022</b><p>品牌展覽紀錄 · 香港</p></div></div>
+</div>
+<div class="nt"><h3 data-en="C — Catalogue search first">C — 目錄搜尋優先</h3>
+<p><b data-en="WHO">對象</b><span data-en="Returning customers and technicians who know the model.">已知型號的回頭客及技術人員。</span></p>
+<p><b data-en="TRADEOFF">取捨</b><span data-en="Fastest lookup, and the event row adds freshness. New visitors get little guidance and it depends on complete catalogue data.">查找最快，展覽列增添時效。新訪客缺乏引導，並依賴完整目錄資料。</span></p>
+<a href="index.html?layout=c" data-en="Open demo, layout C →">開啟示範（版面 C）→</a></div>
+</div>
+</div>
+
+<h2><i>02</i><span data-en="Site tree">網站結構</span></h2>
+<div class="tr"><b data-en="Home">首頁</b>
+<div class="br">
+<div><b data-en="Beauty &amp; Health">美容及健康</b><span data-en="Aesthetics">美容儀器</span><span data-en="Salon skincare">院線護膚</span><span data-en="Health &amp; hygiene">健康衛生</span></div>
+<div><b data-en="Materials testing">建築材料測試</b></div>
+<div><b data-en="Education">教育</b></div>
+<div><b data-en="Catalogue search">目錄搜尋</b><span data-en="Shortlist">候選清單</span><span data-en="Local draft quote">本機報價草稿</span></div>
+<div><b data-en="About">關於</b><span data-en="Projects">項目</span><span data-en="Contact">聯絡</span></div>
+<div><b data-en="Exhibitions">展覽</b><span data-en="Partners">合作伙伴</span></div>
+</div></div>
+
+<h2><i>03</i><span data-en="Workflow">工作流程</span></h2>
+<ol>
+<li data-en="Audit public sources only">審閱公開來源（僅公開頁面）</li>
+<li data-en="Verify public claims before inclusion">核實事實，剔除未能證實的內容</li>
+<li data-en="Group into three sectors and a site tree">歸納三大業務組別及網站結構</li>
+<li data-en="Compare three homepage wireframes">比較三款首頁線框圖</li><li data-en="Build the trilingual catalogue and local quotation draft">建立三語目錄和本機報價查詢草稿</li><li data-en="Test links, layouts and interactions before handover">交付前測試連結、版面及互動流程</li></ol>
+<section id="evidence">
+<h2><i>04</i><span data-en="Evidence">證據</span></h2>
+<div class="src">
+<p><a href="https://www.mediihk.com/" data-en="MEDii home">MEDii 首頁</a><span data-en="The 2022 award and EVE sit high on the page, and the aesthetics menu lists 21 entries. EVE's current status is unknown, so the demo avoids it.">2022 年獎項與 EVE 置於頁面高處，美容儀器選單有 21 項。EVE 現況不明，示範版避免使用。</span></p>
+<p><a href="https://www.mediihk.com/關於麥廸/" data-en="About MEDii">關於麥廸</a><span data-en="Founded in 2004. Sources include Japan, Korea, Europe and the US.">公司成立於 2004 年，貨源包括日本、韓國、歐洲和美國。</span></p>
+<p><a href="https://www.mediihk.com/建築測量/" data-en="Construction surveying">建築測量</a><span data-en="Supports infrastructure projects only. It does not show government endorsement.">只能佐證基建項目，不代表政府認可。</span></p>
+<p><a href="https://oxygenceuticals.com.hk/pages/professionals" data-en="OxygenCeuticals HK">OxygenCeuticals 香港</a><span data-en="Supports the exclusive skincare distributor role.">佐證護膚品獨家代理身份。</span></p>
+<p><a href="https://hk-beauty.com.hk/lite/article-inner/?article_id=21258" data-en="HK Beauty article">HK Beauty 報道</a><span data-en="Confirms only that the 2025 NMN seminar took place.">只確認 2025 年 NMN 講座曾經舉行。</span></p>
+<p><a href="https://gmmed.com.tw" data-en="GMMED Taiwan">GMMED 台灣</a><span data-en="Reference for a short navigation that includes events.">短導覽並包含活動的參考例子。</span></p>
+</div>
+<p data-en="Hangshing was blocked. Jimdo and Search Console were not assessed.">Hangshing 無法存取，Jimdo 與 Search Console 未作評估。</p>
+</section>
+<section id="seo">
+<h2><i>05</i><span data-en="SEO measurement">SEO 量度</span></h2>
+<div class="k">
+<div><h3 data-en="Structure">結構</h3><p data-en="One domain, one shared shortlist, and three locale HTML sets in the same folder. The demo is noindex.">一個網域、一份共用精選清單，三套語言 HTML 放在同一資料夾。示範版設為 noindex。</p></div>
+<div><h3 data-en="Before rollout">上線前</h3><p data-en="Verify photos, product details and URL redirects.">核實相片、產品資料和網址重新導向。</p></div>
+<div><h3 data-en="Baseline">基線</h3><p data-en="Export the prior 28 days of queries, landing pages and devices from Search Console and traffic by page from Jimdo.">先從 Search Console 匯出過去 28 天的搜尋字詞、到達網頁及裝置資料，與 Jimdo 各頁流量對照。</p></div>
+<div><h3 data-en="Success measure">成效指標</h3><p data-en="Track qualified enquiries per 100 visits and completed demonstrations in each business area.">按業務範疇比較每百次到訪帶來的合資格查詢及實際試機次數。</p></div>
+</div>
+</section>
+<footer><p data-en="Design review demo. Not the official MEDii site.">設計檢討示範，並非 MEDii 官方網站。</p></footer>
+</main>
+<script>
+function L(){var d=document.documentElement,en=d.lang!=='en';document.querySelectorAll('[data-en]').forEach(function(n){if(n._o==null)n._o=n.textContent;n.textContent=en?n.getAttribute('data-en'):n._o});d.lang=en?'en':'zh-Hant';document.getElementById('lg').textContent=en?'繁':'EN'}
+</script>
+</body>
+</html>

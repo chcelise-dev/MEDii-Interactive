@@ -1,0 +1,682 @@
+[
+  {
+    "id": "astro",
+    "cat": "beauty",
+    "name": "AstrodomeFacial O2 PLUS⁺",
+    "label": [
+      "護理後光氧面罩儀",
+      "Post-care light and oxygen dome",
+      "护理后光氧面罩仪"
+    ],
+    "desc": [
+      "罩式設計以氧氣噴霧覆蓋面部，用於療程後護膚。設有自動模式，並配備三種 LED 光色模式及 855 nm 近紅外光。",
+      "The dome delivers oxygen mist over the face for post-treatment skincare. It offers automated modes, with three LED colour modes and 855 nm near infrared light.",
+      "罩式设计以氧气喷雾覆盖面部，用于疗程后护肤。设有自动模式，并配备三种 LED 光色模式及 855 nm 近红外光。"
+    ],
+    "specs": [
+      [
+        "LPE 光",
+        "LPE light",
+        "LPE 光"
+      ],
+      [
+        "855 nm 近紅外線",
+        "855 nm near infrared",
+        "855 nm 近红外线"
+      ],
+      [
+        "50% 氧氣噴霧",
+        "50% oxygen mist",
+        "50% 氧气喷雾"
+      ],
+      [
+        "PSA 製氧機",
+        "PSA oxygen generator",
+        "PSA 制氧机"
+      ]
+    ],
+    "originBrand": "OxygenCeuticals",
+    "externalUrl": "https://oxygenceuticals.com.hk/pages/machine-astrodomefacial-o2-plus",
+    "url": "https://oxygenceuticals.com.hk/pages/machine-astrodomefacial-o2-plus"
+  },
+  {
+    "id": "way",
+    "cat": "beauty",
+    "name": "WayBalm",
+    "label": [
+      "非熱能聚焦衝擊波儀",
+      "Non-thermal focused shockwave device",
+      "非热能聚焦冲击波仪"
+    ],
+    "desc": [
+      "WayBalm 以非熱能 3D 聚焦機械衝擊波運作。六個可更換的能量治療頭可按面部及身體部位替換使用。",
+      "WayBalm applies non-thermal 3D focused mechanical shockwaves. Six interchangeable energy applicators let the operator switch between face and body areas.",
+      "WayBalm 以非热能 3D 聚焦机械冲击波运作。六个可更换的能量治疗头可按面部及身体部位替换使用。"
+    ],
+    "specs": [
+      [
+        "非熱能 3D 聚焦機械衝擊波",
+        "Non-thermal 3D focused mechanical shockwaves",
+        "非热能 3D 聚焦机械冲击波"
+      ],
+      [
+        "六個可更換能量治療頭",
+        "Six interchangeable energy applicators",
+        "六个可更换能量治疗头"
+      ]
+    ],
+    "originBrand": "MEDii",
+    "externalUrl": "",
+    "url": "https://oxygenceuticals.com.hk/pages/machine-waybalm"
+  },
+  {
+    "id": "tri",
+    "cat": "beauty",
+    "name": "Plami-Tri",
+    "label": [
+      "冷等離子及超聲波護理儀",
+      "Cold plasma and ultrasound device",
+      "冷等离子及超声波护理仪"
+    ],
+    "desc": [
+      "Plami-Tri 結合噴射式冷等離子與兩支雙頻超聲波手柄。兩支手柄分別提供 1/3 MHz 及 3/10 MHz 頻率。",
+      "Plami-Tri pairs spray cold plasma with two dual-frequency ultrasound handpieces. One handpiece works at 1 and 3 MHz, the other at 3 and 10 MHz.",
+      "Plami-Tri 结合喷射式冷等离子与两支双频超声波手柄。两支手柄分别提供 1/3 MHz 及 3/10 MHz 频率。"
+    ],
+    "specs": [
+      [
+        "三支手具",
+        "Three handpieces",
+        "三支手具"
+      ],
+      [
+        "噴霧式冷等離子",
+        "Spray-type cold plasma",
+        "喷雾式冷等离子"
+      ],
+      [
+        "雙頻超聲波　1/3 MHz 及 3/10 MHz",
+        "Dual-frequency ultrasound: 1/3 MHz and 3/10 MHz",
+        "双频超声波　1/3 MHz 及 3/10 MHz"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://oxygenceuticals.com.hk/pages/machine-plami-tri"
+  },
+  {
+    "id": "hipro",
+    "cat": "beauty",
+    "name": "Hipro V15",
+    "label": [
+      "高強度聚焦超聲波儀",
+      "High-intensity focused ultrasound device",
+      "高强度聚焦超声波仪"
+    ],
+    "desc": [
+      "Hipro V15 是用於面部及身體的高強度聚焦超聲波（HIFU）儀器。操作人員可在 1.5 至 13 mm 之間選用 15 種深度。",
+      "Hipro V15 is a high intensity focused ultrasound (HIFU) system for face and body. Operators can choose from 15 depths between 1.5 and 13 mm.",
+      "Hipro V15 是用于面部及身体的高强度聚焦超声波（HIFU）仪器。操作人员可在 1.5 至 13 mm 之间选用 15 种深度。"
+    ],
+    "specs": [
+      [
+        "技術　HIFU",
+        "Technology: HIFU",
+        "技术　HIFU"
+      ],
+      [
+        "15 種深度選項",
+        "15 depth options",
+        "15 种深度选项"
+      ],
+      [
+        "適用範圍　面部及身體",
+        "Application: face and body",
+        "适用范围　面部及身体"
+      ],
+      [
+        "高強度聚焦超聲波（HIFU）",
+        "High intensity focused ultrasound (HIFU)",
+        "高强度聚焦超声波（HIFU）"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://oxygenceuticals.com.hk/pages/machine-hipro-v15"
+  },
+  {
+    "id": "bella",
+    "cat": "beauty",
+    "name": "Bellasonic 2X Plus",
+    "label": [
+      "雙頻超聲波導入儀",
+      "Dual-frequency ultrasound infusion device",
+      "双频超声波导入仪"
+    ],
+    "desc": [
+      "Bellasonic 2X Plus 以高頻及低頻超聲波進行面部護膚。導入過程無需使用針頭。",
+      "Bellasonic 2X Plus uses high and low frequency ultrasound for facial skincare. Infusion is carried out without needles.",
+      "Bellasonic 2X Plus 以高频及低频超声波进行面部护肤。导入过程无需使用针头。"
+    ],
+    "specs": [
+      [
+        "高頻及低頻超聲波",
+        "High- and low-frequency ultrasound",
+        "高频及低频超声波"
+      ],
+      [
+        "無針導入",
+        "Needle-free infusion",
+        "无针导入"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://oxygenceuticals.com.hk/pages/machine-celleon#bellasonic-2x-plus"
+  },
+  {
+    "id": "deep",
+    "cat": "beauty",
+    "name": "Deepwave",
+    "label": [
+      "局部微波護理儀",
+      "Local-area microwave device",
+      "局部微波护理仪"
+    ],
+    "desc": [
+      "Deepwave 以 2.45 GHz 微波用於下巴及身體部位。自動接觸感應會控制能量輸出，另設冷卻系統。",
+      "Deepwave uses 2.45 GHz microwave energy on the chin and body. Automatic contact sensing controls output. The unit also has a cooling system.",
+      "Deepwave 以 2.45 GHz 微波用于下巴及身体部位。自动接触感应会控制能量输出，另设冷却系统。"
+    ],
+    "specs": [
+      [
+        "2.45 GHz 微波",
+        "2.45 GHz microwave",
+        "2.45 GHz 微波"
+      ],
+      [
+        "接觸偵測及冷卻",
+        "Contact detection and cooling",
+        "接触检测及冷却"
+      ],
+      [
+        "適用範圍　下巴及身體局部",
+        "Applications: chin and local body areas",
+        "适用范围　下巴及身体局部"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://oxygenceuticals.com.hk/pages/machine-deepwave"
+  },
+  {
+    "id": "procare",
+    "cat": "beauty",
+    "name": "ProCare XP",
+    "label": [
+      "空化及射頻身體護理儀",
+      "Cavitation and RF body care device",
+      "空化及射频身体护理仪"
+    ],
+    "desc": [
+      "ProCare XP 集超聲波空化、多極射頻、真空吸力及 EMS 於一機。備有面部及身體手柄。",
+      "ProCare XP brings cavitation, multipolar RF, vacuum suction and EMS into one unit. It comes with handpieces for the face and body.",
+      "ProCare XP 集超声波空化、多极射频、真空吸力及 EMS 于一机。备有面部及身体手柄。"
+    ],
+    "specs": [
+      [
+        "超聲波空化、多極射頻、真空吸力及 EMS",
+        "Cavitation, multipolar RF, vacuum suction and EMS",
+        "超声波空化、多极射频、真空吸力及 EMS"
+      ],
+      [
+        "面部及身體手柄",
+        "Face and body handpieces",
+        "面部及身体手柄"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://oxygenceuticals.com.hk/pages/machine-procare-xp"
+  },
+  {
+    "id": "tune",
+    "cat": "beauty",
+    "name": "ALL TUNE",
+    "label": [
+      "三模組多技術護理平台",
+      "Three-module multi-technology platform",
+      "三模块多技术护理平台"
+    ],
+    "desc": [
+      "OxygenCeuticals ALL TUNE 將 HIFU、LDM 及 RF 集於同一平台。操作人員可用同一台儀器進行面部及身體療程。",
+      "ALL TUNE by OxygenCeuticals places HIFU, LDM and RF on one platform. Operators can use the same machine for face and body treatments.",
+      "OxygenCeuticals ALL TUNE 将 HIFU、LDM 及 RF 集于同一平台。操作人员可用同一台仪器进行面部及身体疗程。"
+    ],
+    "specs": [
+      [
+        "OXY-FU　HIFU",
+        "OXY-FU: HIFU",
+        "OXY-FU　HIFU"
+      ],
+      [
+        "OXY-FX　LDM",
+        "OXY-FX: LDM",
+        "OXY-FX　LDM"
+      ],
+      [
+        "OXY-FD　射頻 (RF)",
+        "OXY-FD: RF",
+        "OXY-FD　射频 (RF)"
+      ]
+    ],
+    "originBrand": "OxygenCeuticals",
+    "externalUrl": "https://oxygenceuticals.com.hk/pages/machine-all-tune",
+    "url": "https://oxygenceuticals.com.hk/pages/machine-all-tune"
+  },
+  {
+    "id": "p96",
+    "cat": "care",
+    "name": "i Fill Ceuti-Shot",
+    "label": [
+      "四星期護膚套裝",
+      "Four-week skincare kit",
+      "四周护肤套装"
+    ],
+    "desc": [
+      "i Fill Ceuti-Shot 套裝是為期四星期的護膚程序。配方含 EGF 胜肽、膠原蛋白及九種形態的透明質酸。",
+      "The i Fill Ceuti-Shot kit is a four-week skincare programme. Its formula contains EGF peptides, collagen and nine forms of hyaluronic acid.",
+      "i Fill Ceuti-Shot 套装是为期四周的护肤程序。配方含 EGF 肽、胶原蛋白及九种形态的透明质酸。"
+    ],
+    "specs": [
+      [
+        "四星期護膚套裝",
+        "Four-week skincare kit",
+        "四周护肤套装"
+      ],
+      [
+        "EGF 胜肽、膠原蛋白及九種形態透明質酸",
+        "EGF peptides, collagen and nine forms of hyaluronic acid",
+        "EGF 肽、胶原蛋白及九种形态透明质酸"
+      ],
+      [
+        "品牌　OxygenCeuticals",
+        "Brand: OxygenCeuticals",
+        "品牌　OxygenCeuticals"
+      ]
+    ],
+    "originBrand": "OxygenCeuticals",
+    "externalUrl": "https://oxygenceuticals.com.hk/products/i-fill-ceuti-shot",
+    "url": "https://oxygenceuticals.com.hk/products/i-fill-ceuti-shot"
+  },
+  {
+    "id": "p38",
+    "cat": "care",
+    "name": "PP Cream",
+    "label": [
+      "護理後護膚霜",
+      "Post-treatment care cream",
+      "护理后护肤霜"
+    ],
+    "desc": [
+      "PP Cream 是療程後護理乳霜，含煙酰胺、紅花籽油及澳洲堅果籽油。備有 15 ml、50 ml 及 200 ml 三種容量。",
+      "PP Cream is an aftercare cream containing niacinamide, safflower seed oil and macadamia seed oil. It comes in 15 ml, 50 ml and 200 ml sizes.",
+      "PP Cream 是疗程后护理乳霜，含烟酰胺、红花籽油及澳洲坚果籽油。备有 15 ml、50 ml 及 200 ml 三种容量。"
+    ],
+    "specs": [
+      [
+        "煙酰胺、紅花籽油及澳洲堅果籽油",
+        "Niacinamide, safflower seed oil and macadamia seed oil",
+        "烟酰胺、红花籽油及澳洲坚果籽油"
+      ],
+      [
+        "15 ml、50 ml 及 200 ml 容量",
+        "15 ml, 50 ml and 200 ml sizes",
+        "15 ml、50 ml 及 200 ml 容量"
+      ],
+      [
+        "品牌　OxygenCeuticals",
+        "Brand: OxygenCeuticals",
+        "品牌　OxygenCeuticals"
+      ]
+    ],
+    "originBrand": "OxygenCeuticals",
+    "externalUrl": "https://oxygenceuticals.com.hk/products/pp-cream",
+    "url": "https://oxygenceuticals.com.hk/products/pp-cream"
+  },
+  {
+    "id": "p74",
+    "cat": "care",
+    "name": "Ceutisome PP Mask",
+    "label": [
+      "護理後面膜",
+      "Aftercare mask",
+      "护理后面膜"
+    ],
+    "desc": [
+      "Ceutisome PP Mask 是療程後護理用的片狀面膜。每份六片，含神經酰胺 NP、泛醇及透明質酸鈉。",
+      "Ceutisome PP Mask is a sheet mask for post-treatment care. It is supplied as six sheets and contains ceramide NP, panthenol and sodium hyaluronate.",
+      "Ceutisome PP Mask 是疗程后护理用的片状面膜。每份六片，含神经酰胺 NP、泛醇及透明质酸钠。"
+    ],
+    "specs": [
+      [
+        "六片裝",
+        "Six sheets",
+        "六片装"
+      ],
+      [
+        "神經酰胺 NP、泛醇及透明質酸鈉",
+        "Ceramide NP, panthenol and sodium hyaluronate",
+        "神经酰胺 NP、泛醇及透明质酸钠"
+      ],
+      [
+        "品牌　OxygenCeuticals",
+        "Brand: OxygenCeuticals",
+        "品牌　OxygenCeuticals"
+      ]
+    ],
+    "originBrand": "OxygenCeuticals",
+    "externalUrl": "https://oxygenceuticals.com.hk/products/ceutisome-pp-mask",
+    "url": "https://oxygenceuticals.com.hk/products/ceutisome-pp-mask"
+  },
+  {
+    "id": "p56",
+    "cat": "care",
+    "name": "i Fill Ceuti-Shot NAD+ H Ampoule",
+    "label": [
+      "補濕安瓶",
+      "Hydration ampoule",
+      "保湿安瓶"
+    ],
+    "desc": [
+      "NAD+ H Ampoule 是 i Fill Ceuti-Shot 系列的補濕安瓶。按四星期程序使用，含泛醇及透明質酸。",
+      "The NAD+ H Ampoule is a hydrating ampoule in the i Fill Ceuti-Shot line. It is used over a four-week programme and contains panthenol and hyaluronic acid.",
+      "NAD+ H Ampoule 是 i Fill Ceuti-Shot 系列的补湿安瓶。按四周程序使用，含泛醇及透明质酸。"
+    ],
+    "specs": [
+      [
+        "四星期程序",
+        "Four-week programme",
+        "四周程序"
+      ],
+      [
+        "泛醇及透明質酸",
+        "Panthenol and hyaluronic acid",
+        "泛醇及透明质酸"
+      ],
+      [
+        "品牌　OxygenCeuticals",
+        "Brand: OxygenCeuticals",
+        "品牌　OxygenCeuticals"
+      ]
+    ],
+    "originBrand": "OxygenCeuticals",
+    "externalUrl": "https://oxygenceuticals.com.hk/products/i-fill-ceuti-shot-nad-h-ampoule",
+    "url": "https://oxygenceuticals.com.hk/products/i-fill-ceuti-shot-nad-h-ampoule"
+  },
+  {
+    "id": "37_1",
+    "cat": "health",
+    "name": "ACCUNIQ i35",
+    "label": [
+      "分段式身體成分分析儀",
+      "Segmental body composition analyser",
+      "分段式人体成分分析仪"
+    ],
+    "desc": [
+      "適合需要在共用空間進行量度的場所。隱藏模式便於在他人在場時量度，摺疊結構則有利搬運及存放。",
+      "Suited to venues that measure in shared spaces. Blind mode supports measuring with others present, and the folding structure eases transport and storage.",
+      "适合需要在共用空间进行测量的场所。隐藏模式便于在他人在场时测量，折叠结构则有利搬运及存放。"
+    ],
+    "specs": [
+      [
+        "量度頻率　5/50/100/250 kHz",
+        "Frequencies: 5/50/100/250 kHz",
+        "测量频率　5/50/100/250 kHz"
+      ],
+      [
+        "隱藏模式　不顯示體重及體脂",
+        "Blind mode: hides weight and body fat",
+        "隐藏模式　不显示体重及体脂"
+      ],
+      [
+        "摺疊式結構",
+        "Folding structure",
+        "折叠式结构"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://www.mediihk.com/衛生健康/體脂分析-體脂磅/"
+  },
+  {
+    "id": "39_1",
+    "cat": "health",
+    "name": "ViroVac",
+    "label": [
+      "手術煙霧抽排機",
+      "Surgical smoke evacuator",
+      "手术烟雾抽排机"
+    ],
+    "desc": [
+      "小型枱面式設計，適合空間有限的程序室。選購時宜按現有喉管口徑核對過濾器接口。",
+      "A compact countertop unit for procedure rooms with limited space. Check the filter port sizes against your existing tubing when selecting.",
+      "小型台面式设计，适合空间有限的操作室。选购时宜按现有管路口径核对过滤器接口。"
+    ],
+    "specs": [
+      [
+        "過濾器設三個接口　6.4/9.5/22 mm",
+        "Filter with three ports: 6.4/9.5/22 mm",
+        "过滤器设三个接口　6.4/9.5/22 mm"
+      ],
+      [
+        "小型枱面式",
+        "Compact countertop format",
+        "小型台面式"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://www.mediihk.com/衛生健康/手術排煙器-吸煙機/"
+  },
+  {
+    "id": "26_19",
+    "cat": "testing",
+    "name": "ELE ATRP 2000",
+    "label": [
+      "混凝土抗壓試驗機",
+      "Concrete compression testing machine",
+      "混凝土抗压试验机"
+    ],
+    "desc": [
+      "供建築材料實驗室進行混凝土試件抗壓測試。訂購前宜確認試件規格、所依標準，以及場地承重與電力安排。",
+      "For concrete specimen compression testing in construction materials laboratories. Confirm specimen sizes, applicable standards, and floor loading and power arrangements before ordering.",
+      "供建筑材料实验室进行混凝土试件抗压测试。订购前宜确认试件规格、所依标准，以及场地承重与电力安排。"
+    ],
+    "specs": [
+      [
+        "自動對中下壓板",
+        "Self-centring lower platen",
+        "自动对中下压板"
+      ],
+      [
+        "附連鎖開關的安全門",
+        "Safety gates with interlock switches",
+        "配备联锁开关的安全门"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://www.mediihk.com/建築測量/ele-international/ele-壓磚機-混凝土測試/"
+  },
+  {
+    "id": "27_1",
+    "cat": "testing",
+    "name": "ELE Rapid Moisture Tester",
+    "label": [
+      "土壤水分快速測定儀",
+      "Rapid soil moisture tester",
+      "土壤水分快速测定仪"
+    ],
+    "desc": [
+      "適合需要快速取得土壤含水量讀數的工作。隨附的電子秤有助統一樣本稱量。",
+      "For work where a quick soil moisture reading is needed. The supplied electronic balance helps keep sample weighing consistent.",
+      "适合需要快速取得土壤含水量读数的工作。随附的电子秤有助统一样本称量。"
+    ],
+    "specs": [
+      [
+        "量度範圍　含水量 0–50%",
+        "Range: 0–50% moisture",
+        "测量范围　含水量 0–50%"
+      ],
+      [
+        "樣本量　8 g",
+        "Sample size: 8 g",
+        "样本量　8 g"
+      ],
+      [
+        "內置壓力錶，隨附電子秤",
+        "Built-in pressure gauge. Electronic balance supplied",
+        "内置压力表，随附电子秤"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://www.mediihk.com/建築測量/ele-international/土壤測試/"
+  },
+  {
+    "id": "26_6",
+    "cat": "testing",
+    "name": "ELE Concrete Mixer",
+    "label": [
+      "實驗室混凝土攪拌機",
+      "Laboratory concrete mixer",
+      "实验室混凝土搅拌机"
+    ],
+    "desc": [
+      "用於實驗室製備混凝土試樣。宜按每批所需試件數量核對容量是否足夠。",
+      "For preparing concrete samples in the laboratory. Check the capacity against the number of specimens required per batch.",
+      "用于实验室制备混凝土试样。宜按每批所需试件数量核对容量是否足够。"
+    ],
+    "specs": [
+      [
+        "56/40 L",
+        "56/40 L",
+        "56/40 L"
+      ],
+      [
+        "可調式攪拌葉片",
+        "Adjustable blades",
+        "可调式搅拌叶片"
+      ],
+      [
+        "可傾倒式設計",
+        "Tipping mechanism",
+        "可倾倒式设计"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://www.mediihk.com/建築測量/ele-international/ele-壓磚機-混凝土測試/"
+  },
+  {
+    "id": "32_1",
+    "cat": "education",
+    "name": "Lyte 10 Universal",
+    "label": [
+      "手提電腦及平板電腦充電櫃",
+      "Laptop and tablet charging cabinet",
+      "笔记本电脑及平板电脑充电柜"
+    ],
+    "desc": [
+      "適合小組教學或辦公室集中存放及充電。選購時宜核對裝置連保護套的尺寸。",
+      "For centralised storage and charging in small-group teaching or office settings. Check device dimensions, including cases, when selecting.",
+      "适合小组教学或办公室集中存放及充电。选购时宜核对设备连保护套的尺寸。"
+    ],
+    "specs": [
+      [
+        "容量　10 部手提電腦或平板電腦",
+        "Capacity: 10 laptops or tablets",
+        "容量　10 台笔记本电脑或平板电脑"
+      ],
+      [
+        "裝置尺寸　最大 15.6 吋",
+        "Device size: up to 15.6 inches",
+        "设备尺寸　最大 15.6 英寸"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://www.mediihk.com/教育器材/充電櫃-charging-cabinet/"
+  },
+  {
+    "id": "33_1",
+    "cat": "education",
+    "name": "Lyte 32 Universal",
+    "label": [
+      "手提電腦及平板電腦手推車",
+      "Laptop and tablet trolley",
+      "笔记本电脑及平板电脑手推车"
+    ],
+    "desc": [
+      "適合整班裝置需在課室之間調動的學校。宜考慮走廊、升降機及存放位置的通行空間。",
+      "For schools moving a class set of devices between rooms. Consider clearance in corridors, lifts and storage areas.",
+      "适合整班设备需在教室之间调动的学校。宜考虑走廊、电梯及存放位置的通行空间。"
+    ],
+    "specs": [
+      [
+        "容量　32 部手提電腦或平板電腦",
+        "Capacity: 32 laptops or tablets",
+        "容量　32 台笔记本电脑或平板电脑"
+      ],
+      [
+        "裝置尺寸　最大 15.6 吋",
+        "Device size: up to 15.6 inches",
+        "设备尺寸　最大 15.6 英寸"
+      ],
+      [
+        "頂部把手及橡膠輪",
+        "Top handles and rubber wheels",
+        "顶部把手及橡胶轮"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://www.mediihk.com/教育器材/充電車-charging-trolley/"
+  },
+  {
+    "id": "35_1",
+    "cat": "education",
+    "name": "TabCabby 16 Charge & Sync",
+    "label": [
+      "流動裝置充電及同步裝置",
+      "Mobile device charge and sync unit",
+      "移动设备充电及同步装置"
+    ],
+    "desc": [
+      "適合需要同時為多部裝置充電及同步資料的課室或資訊科技團隊。宜確認裝置連接線是否配合 USB-A 介面。",
+      "For classrooms or IT teams that charge and sync data on many devices at once. Confirm that device cables suit a USB-A connection.",
+      "适合需要同时为多台设备充电及同步数据的教室或信息技术团队。宜确认设备数据线是否配合 USB-A 接口。"
+    ],
+    "specs": [
+      [
+        "容量　最多 16 部流動裝置",
+        "Capacity: up to 16 mobile devices",
+        "容量　最多 16 台移动设备"
+      ],
+      [
+        "裝置尺寸　最大 11 吋",
+        "Device size: up to 11 inches",
+        "设备尺寸　最大 11 英寸"
+      ],
+      [
+        "16 埠 USB-A 集線器，支援充電及同步",
+        "16-port USB-A hub for charging and sync",
+        "16 口 USB-A 集线器，支持充电及同步"
+      ]
+    ],
+    "originBrand": "",
+    "externalUrl": "",
+    "url": "https://www.mediihk.com/教育器材/充電及同步-charge-sync/"
+  }
+]
